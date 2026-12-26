@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI predictions for 2027</title>
+<meta name="description" content="Six AI predictions for 2027, each with its evidence, its counter-evidence and a number anyone can check in December 2027.">
+<link rel="canonical" href="https://sumit-cosmoplex.github.io/ai-predictions-2027/">
+<meta property="og:type" content="article"><meta property="og:url" content="https://sumit-cosmoplex.github.io/ai-predictions-2027/">
+<meta property="og:title" content="Six AI Predictions for 2027: Survival of the Most Adaptable">
+<meta property="og:description" content="Six AI predictions for 2027, each with its evidence, its counter-evidence and a number anyone can check in December 2027.">
+<meta property="og:image" content="https://sumit-cosmoplex.github.io/ai-predictions-2027/card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="author" content="Sumit Bhosale"><meta name="theme-color" content="#DCE7FA">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@Sumit3r">
+<link rel="preload" href="fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:500 600;font-display:swap;src:url(fonts/bodoni.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/bodoni-italic.woff2) format("woff2")}
+@font-face{font-family:"Literata";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/literata.woff2) format("woff2")}
+@font-face{font-family:"Literata";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/literata-italic.woff2) format("woff2")}
+/* Layout: one left-aligned reading column on cool paper. Pale-blue bands (hero, art plates, calls) overhang it by one gutter and run edge to edge on a phone. */
+:root{
+  color-scheme:light;
+  --paper:#F4F6FA; --ink:#0E1B2E; --navy:#071E45; --blue:#1D4FD8; --sky:#9EC3FF; --gold:#FFB000; --band:#DCE7FA; --soft:#EAF1FD; --figure:#071E45; --card:#fff;
+  --muted:color-mix(in srgb,var(--ink) 70%,var(--paper));
+  --rule:color-mix(in srgb,var(--ink) 18%,var(--paper));
+  --display:"Bodoni Moda","Bodoni 72",Didot,"Playfair Display",Georgia,serif;
+  --text:Literata,Charter,"Iowan Old Style","Source Serif 4",Georgia,serif;
+  --gutter:clamp(1.25rem,5.6vw,2.5rem);
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.62 var(--text);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+h1,h2,h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+a{color:var(--blue);text-decoration-thickness:.07em;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.14em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+::selection{background:var(--sky);color:#071E45}
+.col{max-width:calc(41.25rem + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.plate svg,.hero-art svg{display:block;width:100%;height:100%}
+
+/* reading progress */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;z-index:10;pointer-events:none}
+.progress i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+
+/* hero */
+.hero{background:var(--band);color:var(--navy);padding-bottom:clamp(2.2rem,8vw,3.75rem)}
+.hero-art{height:min(60vw,27rem);overflow:hidden}
+.kicker{font-weight:600;font-size:.9em;color:var(--blue);margin:1.7rem 0 .8rem}
+h1{font:500 clamp(3.1rem,13.6vw,6.75rem)/.95 var(--display);letter-spacing:-.02em}
+.dek{font:italic 500 clamp(1.5rem,6.4vw,2.4rem)/1.12 var(--display);color:var(--blue);margin-top:1.1rem;text-wrap:balance}
+.hero .standfirst{font:400 1em/1.5 var(--text);color:var(--ink);margin:1.2rem 0 1.7rem;max-width:30em}
+.byline{border-top:1px solid color-mix(in srgb,var(--navy) 30%,var(--band));padding-top:1rem;font-size:.9em;line-height:1.45}
+.byline b{display:block;font-weight:600}
+.byline span{display:block;color:color-mix(in srgb,var(--ink) 78%,var(--band))}
+
+/* sections */
+section{padding-top:clamp(3rem,10vw,4.75rem)}
+section p{margin-bottom:1.15em}
+.plate{margin:0 calc(-1*var(--gutter)) 1.9rem;aspect-ratio:5/3;background:var(--band);overflow:hidden}
+.label{font-weight:600;font-size:.86em;color:var(--blue);margin-bottom:.6rem}
+h2{font:500 clamp(2.6rem,11vw,4.6rem)/.98 var(--display);letter-spacing:-.018em}
+h2.plain{font-size:clamp(2.15rem,8.8vw,3.5rem);line-height:1.02;margin-bottom:1.5rem}
+.standfirst{font:italic 400 1.3em/1.34 var(--text);margin:.95rem 0 1.7rem;text-wrap:balance}
+h3{font:600 1.06em/1.3 var(--text);margin:2.1em 0 .7em}
+
+/* in brief */
+.brief ol{list-style:none;padding:0;margin:1.7rem 0;border-top:2px solid var(--ink)}
+.brief li{display:grid;grid-template-columns:2.5rem 1fr;padding:1rem 0 1.05rem;border-bottom:1px solid var(--rule)}
+.brief .n{font:500 2.2rem/1 var(--display);color:var(--blue)}
+.brief li a{font-weight:600;color:var(--ink);text-decoration-color:var(--blue)}
+.brief li span{display:block;font-size:.92em;line-height:1.5;color:var(--muted);margin-top:.25rem}
+.jump{font-size:.9em;color:var(--muted)}
+
+/* one big figure */
+.stat{margin:2.3rem 0;border-top:2px solid var(--ink);padding-top:1rem;container-type:inline-size}
+.stat b{display:block;font:600 clamp(2.6rem,min(21vw,calc((100vw - 2.5rem)/(var(--len)*.58))),7.5rem)/.9 var(--display);letter-spacing:-.02em;color:var(--figure);white-space:nowrap}
+@supports (width:1cqi){.stat b{font-size:clamp(2.6rem,min(21cqi,calc(100cqi/(var(--len)*.58))),7.5rem)}}
+.stat figcaption{margin-top:.75rem;font-size:.9em;line-height:1.45;color:var(--muted);max-width:27em}
+
+/* the marketing aside */
+.quip{margin:2.5rem 0;padding:.15rem 0 .35rem 1.15rem;border-left:5px solid var(--gold)}
+.quip-label{font:600 .8em/1.3 var(--text);color:var(--muted);margin-bottom:.5rem}
+.quip-text{font:italic 500 clamp(1.6rem,6.8vw,2.2rem)/1.14 var(--display);letter-spacing:-.008em;margin-bottom:0;text-wrap:balance}
+
+/* the evidence against */
+.counter{border-top:1px solid var(--rule);margin-top:2rem;padding-top:1.1rem}
+.counter-label{font:600 .8em/1.3 var(--text);color:var(--muted);margin-bottom:.45rem}
+
+/* the call */
+.call{background:var(--soft);color:var(--ink);border-top:5px solid var(--gold);margin:2.1rem calc(-1*var(--gutter)) 0;padding:1.8rem var(--gutter) 1.7rem}
+.call h3{font:600 1.05em/1.3 var(--text);color:var(--navy);margin:0 0 .65rem}
+.call p{margin-bottom:1.1rem}
+.call .check{border-top:1px solid color-mix(in srgb,var(--navy) 22%,var(--soft));padding-top:.95rem;font-size:.92em;line-height:1.5}
+.call .check b{display:block;font-weight:600;color:var(--navy);margin-bottom:.2rem}
+.copy{font:600 .86rem/1 var(--text);color:#fff;background:var(--blue);border:0;border-radius:999px;padding:.85em 1.25em;min-height:44px;cursor:pointer}
+.copy:hover{background:var(--navy)}
+.more{font-size:.86em;margin:1rem 0 0}
+
+/* five more things */
+.side h3{font:italic 500 clamp(1.55rem,6.4vw,2rem)/1.12 var(--display);letter-spacing:-.008em;margin:2.2rem 0 .6rem;padding-top:1.3rem;border-top:1px solid var(--rule)}
+
+/* what I would do */
+.steps{list-style:none;padding:0;margin:0 0 1.6rem;border-top:1px solid var(--rule)}
+.steps li{padding:.9rem 0 .95rem;border-bottom:1px solid var(--rule)}
+.steps b{font-weight:600}
+
+/* scorecard */
+.score{list-style:none;padding:0;margin:1.7rem 0 2.2rem;border-top:2px solid var(--ink)}
+.score>li{padding:1.1rem 0 1.25rem;border-bottom:1px solid var(--rule)}
+.score h3{margin:0 0 .15rem;font-size:1em}
+.score .src{font-size:.84em;color:var(--muted);margin-bottom:.8rem}
+.score dl{display:grid;grid-template-columns:1fr 1fr;gap:1rem;font-variant-numeric:lining-nums tabular-nums}
+.score dl>div{border-top:3px solid var(--rule);padding-top:.5rem}
+.score dl>div.mine{border-top-color:var(--gold)}
+.score dt{font-size:.8em;font-weight:600;color:var(--muted)}
+.score dd{font-size:.97em;line-height:1.4}
+.score .mine dd{font-weight:600;color:var(--figure)}
+.signoff{font-style:italic;color:var(--muted)}
+
+/* how it was made */
+.big{font:600 clamp(3rem,15vw,5rem)/.9 var(--display);letter-spacing:-.02em;color:var(--figure);margin-bottom:.5rem}
+.big-note{color:var(--muted)}
+.plainlist{list-style:none;padding:0;margin:0 0 1.8rem;border-top:1px solid var(--rule)}
+.plainlist li{padding:.75rem 0;border-bottom:1px solid var(--rule);font-size:.95em;line-height:1.5}
+.bill{--s:9px;background:var(--card);margin:0 0 1.7rem;padding:1.4rem 1.25rem calc(1.4rem + var(--s));
+  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--s)) 100%;
+  mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--s)) 100%}
+.bill h3{margin:0 0 .9rem;font-size:1em}
+.bill dl>div{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;padding:.75rem 0;border-top:1px dashed var(--rule);font-variant-numeric:lining-nums tabular-nums}
+.bill dt{font-weight:600}
+.bill .qty{font-weight:600;text-align:right;white-space:nowrap}
+.bill .note{grid-column:1/-1;font-size:.86em;line-height:1.45;color:var(--muted)}
+
+/* sources and reading */
+.sources details{border-top:1px solid var(--rule)}
+.sources details:last-of-type{border-bottom:1px solid var(--rule)}
+.sources summary{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 0;font-weight:600;cursor:pointer;list-style:none}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary span{font-weight:400;font-size:.86em;color:var(--muted);white-space:nowrap}
+.sources summary span::after{content:"  +";font-weight:600;color:var(--blue)}
+.sources details[open] summary span::after{content:"  \2212"}
+.sources ul,.reading ul{list-style:none;padding:0;margin:0 0 1.2rem;font-size:.88em;line-height:1.52}
+.sources li,.reading li{padding:.6rem 0;border-top:1px dotted var(--rule)}
+.reading h3{margin:1.8em 0 .3em}
+.reading ul{font-size:.93em}
+
+/* footer */
+footer{margin-top:clamp(3.5rem,11vw,5.5rem);background:var(--band);color:var(--ink);padding-block:2.4rem 3rem;font-size:.9em;line-height:1.55}
+footer p{margin-bottom:.8rem}
+footer .who{font:italic 500 1.7rem/1.15 var(--display);margin-bottom:1rem}
+
+/* Bodoni's hairlines vanish on phones at its display cut, so ask for a sturdier optical size */
+h1,h2,.stat b,.big{font-variation-settings:"opsz" 28}
+.dek,.quip-text,.side h3,.brief .n,footer .who{font-variation-settings:"opsz" 16}
+
+/* touch */
+a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a:active,summary:active{opacity:.6}
+button:active{transform:scale(.97)}
+.brief li a{display:block}
+.more a,.jump a,.score .src a{display:inline-block;padding-block:.35em}
+.sources summary{min-height:3.25rem;align-items:center}
+
+/* dock: where you are, and the way to anywhere else, within thumb reach */
+.dock{position:fixed;z-index:9;left:0;right:0;bottom:calc(.75rem + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:.5rem;padding-inline:1rem;pointer-events:none;transition:transform .32s cubic-bezier(.2,.8,.2,1),visibility .32s}
+.dock[data-off]{transform:translateY(calc(100% + 2rem + env(safe-area-inset-bottom)));visibility:hidden}
+.dock button{pointer-events:auto;font:600 1rem/1.2 var(--text);color:var(--navy);background:rgb(255 255 255/.86);box-shadow:0 6px 24px rgb(7 30 69/.16);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid rgb(7 30 69/.14);border-radius:999px;min-height:48px;padding:0 1.15rem;cursor:pointer;display:flex;align-items:center;gap:.6rem;transition:transform .15s}
+.dock svg{width:1.1rem;height:1.1rem;flex:none}
+.dock [hidden]{display:none}
+
+/* contents sheet */
+.sheet{position:fixed;inset:auto 0 0 0;width:100%;max-width:36rem;max-height:82dvh;margin:0 auto;border:0;border-radius:1.25rem 1.25rem 0 0;padding:0 1.25rem calc(1rem + env(safe-area-inset-bottom));background:var(--paper);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
+.sheet[open]{animation:rise .34s cubic-bezier(.2,.8,.2,1)}
+.sheet::backdrop{background:rgb(7 30 69/.32)}
+@keyframes rise{from{transform:translateY(100%)}}
+.sheet header{position:sticky;top:0;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:.9rem 0 .5rem}
+.sheet h2{font-size:1.9rem}
+.sheet header button{font:600 1rem/1 var(--text);color:var(--blue);background:none;border:0;min-height:44px;padding:0 .25rem;cursor:pointer}
+.sheet ul{list-style:none;margin:0;padding:0}
+.sheet li a{display:flex;align-items:center;gap:.9rem;min-height:50px;padding:.35rem 0;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:1.06rem;line-height:1.3}
+.sheet li a b{font:600 1.25rem/1 var(--display);color:var(--blue);width:1.1rem}
+.sheet li a[aria-current]{font-weight:600;color:var(--blue)}
+footer{padding-bottom:calc(6.5rem + env(safe-area-inset-bottom))}
+
+@media (min-width:48em){
+  body{font-size:1.25rem}
+  .hero-art{height:min(42vw,30rem)}
+}
+
+/* discussion */
+.argue{font-size:.92em;margin:1rem 0 0}
+.argue a{display:inline-block;padding:.35em 0;margin-right:1.2em}
+.col{padding-inline:max(var(--gutter),env(safe-area-inset-left)) max(var(--gutter),env(safe-area-inset-right))}
+.hero-art{margin-top:env(safe-area-inset-top)}
+.argue a{min-height:44px}
+.discuss .ask{font:italic 500 clamp(1.6rem,6.8vw,2.2rem)/1.14 var(--display);text-wrap:balance;font-variation-settings:"opsz" 16}
+.routes{list-style:none;padding:0;margin:0 0 1.8rem;border-top:1px solid var(--rule)}
+.routes li{border-bottom:1px solid var(--rule);padding:.8rem 0}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+<div class="hero-art"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><defs><pattern id="a0-grid" width="60" height="60" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="32" height="32" fill="none" stroke="#5B86DA" stroke-width="3" opacity=".42"/></pattern></defs><rect width="1200" height="720" fill="url(#a0-grid)"/><rect x="374" y="14" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="614" y="14" width="32" height="32" fill="#2F66FF"/><rect x="734" y="14" width="32" height="32" fill="#2F66FF"/><rect x="914" y="14" width="32" height="32" fill="#2F66FF"/><rect x="14" y="74" width="32" height="32" fill="#2F66FF"/><rect x="74" y="74" width="32" height="32" fill="#2F66FF"/><rect x="194" y="74" width="32" height="32" fill="#2F66FF"/><rect x="254" y="74" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="374" y="74" width="32" height="32" fill="#2F66FF"/><rect x="74" y="134" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="194" y="134" width="32" height="32" fill="#2F66FF"/><rect x="614" y="134" width="32" height="32" fill="#2F66FF"/><rect x="674" y="134" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="974" y="134" width="32" height="32" fill="#2F66FF"/><rect x="14" y="194" width="32" height="32" fill="#2F66FF"/><rect x="254" y="194" width="32" height="32" fill="#2F66FF"/><rect x="374" y="194" width="32" height="32" fill="#2F66FF"/><rect x="434" y="194" width="32" height="32" fill="#2F66FF"/><rect x="554" y="194" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="1094" y="194" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="254" y="254" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="494" y="254" width="32" height="32" fill="#2F66FF"/><rect x="614" y="254" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="374" y="314" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="434" y="314" width="32" height="32" fill="#2F66FF"/><rect x="1154" y="314" width="32" height="32" fill="#2F66FF"/><rect x="14" y="374" width="32" height="32" fill="#2F66FF"/><rect x="134" y="374" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="494" y="374" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="614" y="374" width="32" height="32" fill="#2F66FF"/><rect x="1034" y="374" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="1094" y="374" width="32" height="32" fill="#2F66FF"/><rect x="74" y="434" width="32" height="32" fill="#2F66FF"/><rect x="134" y="434" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="314" y="434" width="32" height="32" fill="#2F66FF"/><rect x="1094" y="434" width="32" height="32" fill="#2F66FF"/><rect x="254" y="494" width="32" height="32" fill="#2F66FF"/><rect x="254" y="554" width="32" height="32" fill="#2F66FF"/><rect x="854" y="554" width="32" height="32" fill="#2F66FF"/><rect x="974" y="554" width="32" height="32" fill="#2F66FF"/><rect x="1154" y="554" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="314" y="614" width="32" height="32" fill="#2F66FF"/><rect x="494" y="614" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="554" y="614" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="974" y="614" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="254" y="674" width="32" height="32" fill="#2F66FF"/><rect x="674" y="674" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="854" y="674" width="32" height="32" fill="#5B86DA" opacity=".7"/><rect x="660" y="180" width="360" height="360" fill="#DCE7FA"/><path d="M0 360H710" stroke="#071E45" stroke-width="3"/><circle cx="840" cy="360" r="130" fill="none" stroke="#071E45" stroke-width="3"/><circle cx="840" cy="360" r="96" fill="#FFB000"/></svg></div>
+<div class="col">
+<p class="kicker">Six AI Predictions for 2027</p>
+<h1>Survival of the Most Adaptable</h1>
+<p class="dek">When Building Is Nearly Free. Proof Is Not.</p>
+<p class="standfirst">Software got cheap enough to throw away and tokens cheap enough to waste. What stays expensive in 2027 is evidence that any of it works.</p>
+<p class="byline"><b>Sumit Bhosale</b><span>Founder and chief executive, Cosmoplex AI, Bengaluru</span><span>26 December 2026. About a 17-minute read.</span></p>
+</div>
+</header>
+
+<main>
+
+<section class="col brief" id="brief">
+<h2 class="plain">In brief</h2>
+<p>AI made building nearly free in 2026. That moved the hard part to choosing, deploying and changing course, and it made proof the scarce good. Six predictions for 2027 follow.</p>
+<ol>
+<li><b class="n">1</b><div><a href="#choice">Choosing gets harder than building.</a><span>App launches nearly double again, attention stays flat and value moves to whoever filters.</span></div></li>
+<li><b class="n">2</b><div><a href="#desk-work">The desk-work gap widens.</a><span>AI can do far more office work than companies use it for. The distance between firms grows faster than the distance between models.</span></div></li>
+<li><b class="n">3</b><div><a href="#physical-ai">Physical AI has to show results.</a><span>Narrow machines win paid work. Humanoid shipments fall short of forecast.</span></div></li>
+<li><b class="n">4</b><div><a href="#disposable">Software becomes disposable.</a><span>Customers build and discard the edge of their software. Vendors are left selling the core.</span></div></li>
+<li><b class="n">5</b><div><a href="#adaptability">The most adaptable survive.</a><span>The share of teams that can swap an AI model as a settings change at least doubles, from 13%.</span></div></li>
+<li><b class="n">6</b><div><a href="#tokenmaxxing">Token gluttony returns as “abundance”.</a><span>More than half of enterprises overrun their AI budget.</span></div></li>
+</ol>
+<p><a href="#also-expect">Five more things</a> will happen around the six and are not scored: rushed rules, misplaced blame, more cyber attacks, a wider gap by income and more underdog wins.</p>
+<p>Each call is tied to a published number and can be checked in December 2027. The article draws on 88 sources, each listed with its details at the end.</p>
+<p class="jump">Also on this page: <a href="#what-to-do">what I would do in 2027</a>, <a href="#scorecard">the scorecard</a>, <a href="#discuss">the discussion</a>, <a href="#how-it-was-made">how this article was made</a>, <a href="#sources">all 88 sources</a> and <a href="#further-reading">further reading</a>.</p>
+</section>
+
+<section class="col" id="premise">
+<h2 class="plain">Building got cheap. Proving did not.</h2>
+<p>In the 12 months to September, GitHub recorded <a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">34.3 billion commits</a> from developers and their AI agents. The year before, the figure was 12.9 billion. By September, AI agents were opening more than 40% of pull requests, the unit in which new code is proposed, according to GitHub’s annual Octoverse report.</p>
+<figure class="stat" style="--len:6"><b>34.3bn</b><figcaption>commits recorded on GitHub in a year, up from 12.9 billion</figcaption></figure>
+<p>Andreessen Horowitz, the venture-capital firm, says in its <a href="https://a16z.com/newsletter/big-ideas-2027-part-1/">Big Ideas for 2027</a> that teams can now test roughly 1,000 times more ideas.</p>
+<p>I believe it. The more useful question is what happens next. When making something costs almost nothing, three things stay expensive: choosing among the results, putting them to work and changing course when something better turns up. All three depend on proof, and proof is what 2027 will be short of.</p>
+<p>What follows are six predictions for 2027, the evidence for and against each, and a scorecard for checking them in December.</p>
+<p>I write from the last mile, and after trying AI transformation inside organisations. I have sold rock-breakers to more than 1,000 owner-run traders across five Indian states. I teach AI to 8,000 blue-collar workers over WhatsApp. My company builds AI action models for small and mid-sized businesses. From there, the models are not the constraint. The owner’s time and trust are.</p>
+</section>
+
+<section class="col" id="choice">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><defs><pattern id="a1-dots" x="60" y="60" width="120" height="120" patternUnits="userSpaceOnUse"><circle cx="60" cy="60" r="38" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".55"/></pattern></defs><rect x="60" y="60" width="1080" height="600" fill="url(#a1-dots)"/><rect x="420" y="300" width="360" height="120" fill="#DCE7FA"/><rect x="418" y="298" width="364" height="124" rx="62" fill="none" stroke="#FFB000" stroke-width="7"/><circle cx="480" cy="360" r="38" fill="none" stroke="#071E45" stroke-width="4"/><circle cx="600" cy="360" r="38" fill="#071E45"/><circle cx="720" cy="360" r="38" fill="none" stroke="#071E45" stroke-width="4"/></svg></figure>
+<p class="label">Prediction 1 of 6</p>
+<h2>The paradox of choice</h2>
+<p class="standfirst">Choosing gets harder than building.</p>
+<p>Supply doubled. Attention did not. Apple’s App Store took in about <a href="https://9to5mac.com/2026/07/20/report-app-store-added-nearly-as-many-new-apps-in-h1-2026-as-in-all-of-2025">560,000 new apps in the first half of 2026</a>, nearly as many as in all of 2025, while downloads grew 2%, according to Sensor Tower, an app-analytics firm. Sensor Tower forecasts <a href="https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2">6.7 million app launches</a> across Apple’s and Google’s stores in 2027, up 90%.</p>
+<figure class="stat" style="--len:7"><b>560,000</b><figcaption>new App Store apps in six months. Downloads grew 2%.</figcaption></figure>
+<p>The ideas are converging too. In a 2024 Stanford study, reviewers rated AI-generated research ideas as more novel than those of human experts. Yet of the <a href="https://arxiv.org/html/2409.04109v1">4,000 ideas generated on each topic</a>, about 5% were distinct. Each idea looks new to the person who reads one. The pile looks the same to the person who reads them all.</p>
+<p>Investors read the pile. A Columbia Business School study of matched software startups found that those building with generative AI <a href="https://business.columbia.edu/faculty/research/can-startups-generate-competitive-advantage-ai-tools">raised about 15% less</a>, most of all in crowded markets. The authors’ reading is that a tool everyone has stops setting anyone apart.</p>
+<p>Buyers do not freeze in front of all this. They retreat to what they know. In 6sense’s study of about 3,600 business purchases, <a href="https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/">91.7% of winning vendors</a> were on the buyer’s shortlist on day one. In a survey by VML, a marketing agency, <a href="https://www.marketscale.com/industries/marketing-tech/vml-study-finds-38-of-enterprise-b2b-purchases-end-with-no-decision">71% of buyers</a> chose a safe, well-known supplier over one they thought was better value. Among small businesses that use AI, <a href="https://www.goldmansachs.com/community-impact/10000-small-businesses-voices/insights/ai-presents-a-major-opportunity-for-small-businesses">48% told Goldman Sachs</a> that choosing the right tool is hard.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">When every product can claim every feature, the brand is no longer the logo. It is the shortlist.</p></aside>
+<div class="counter"><p class="counter-label">The other side</p><p>The evidence is not one-sided. A review of 50 experiments found the average “choice overload” effect to be <a href="https://ideas.repec.org/a/oup/jconrs/v37y2010i3p409-425.html">near zero</a>. The harm appears when options are complex and the choice is final, which describes buying AI rather well.</p></div>
+<div class="call"><h3>The call</h3><p>App launches nearly double again in 2027 and attention stays flat. Value moves to whoever filters: evaluators, trusted distributors and, in time, the buyer’s own AI agent. It has started with shoppers. On Cyber Monday 2026, visits to US retailers from AI assistants <a href="https://www.retailtouchpoints.com/news/cyber-monday-2026-sales-hit-record-15-6-billion-adobe-analytics/622326/">rose 91% and converted 72% better</a> than other traffic, according to Adobe Analytics.</p><p class="check"><b>Check in December 2027</b>App launches above 6.7 million, with App Store downloads up less than 5%. Winning vendors already on the day-one shortlist still above 90%.</p><button class="copy" type="button" data-text="Prediction 1 of 6: Choosing gets harder than building. App launches nearly double again in 2027 and attention stays flat. Value moves to whoever filters: evaluators, trusted distributors and, in time, the buyer’s own AI agent. It has started with shoppers. On Cyber Monday 2026, visits to US retailers from AI assistants rose 91% and converted 72% better than other traffic, according to Adobe Analytics. Check in December 2027: App launches above 6.7 million, with App Store downloads up less than 5%. Winning vendors already on the day-one shortlist still above 90%. From “Survival of the Most Adaptable” by Sumit Bhosale.">Copy this call</button></div>
+<p class="argue"><a href="#discuss">Argue with this call</a><a href="https://x.com/intent/post?text=%40Sumit3r%20Prediction%201%20of%206%3A%20Choosing%20gets%20harder%20than%20building.%20I%20disagree%2C%20because%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a></p>
+<p class="more"><a href="#src-choice">The 9 sources behind this prediction</a></p>
+</section>
+
+<section class="col" id="desk-work">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><rect x="137" y="546" width="26" height="34" fill="#2F66FF"/><rect x="237" y="534" width="26" height="41" fill="#2F66FF"/><rect x="337" y="519" width="26" height="51" fill="#2F66FF"/><rect x="437" y="498" width="26" height="67" fill="#2F66FF"/><rect x="537" y="470" width="26" height="90" fill="#2F66FF"/><rect x="637" y="433" width="26" height="122" fill="#2F66FF"/><rect x="737" y="383" width="26" height="167" fill="#2F66FF"/><rect x="837" y="316" width="26" height="229" fill="#2F66FF"/><rect x="937" y="227" width="26" height="313" fill="#2F66FF"/><rect x="1037" y="106" width="26" height="429" fill="#FFB000"/><polyline points="150,546 250,534 350,519 450,498 550,470 650,433 750,383 850,316 950,227 1050,106" fill="none" stroke="#5B86DA" stroke-width="4"/><polyline points="150,580 250,575 350,570 450,565 550,560 650,555 750,550 850,545 950,540 1050,535" fill="none" stroke="#071E45" stroke-width="4"/><circle cx="150" cy="546" r="17" fill="#5B86DA"/><circle cx="250" cy="534" r="17" fill="#5B86DA"/><circle cx="350" cy="519" r="17" fill="#5B86DA"/><circle cx="450" cy="498" r="17" fill="#5B86DA"/><circle cx="550" cy="470" r="17" fill="#5B86DA"/><circle cx="650" cy="433" r="17" fill="#5B86DA"/><circle cx="750" cy="383" r="17" fill="#5B86DA"/><circle cx="850" cy="316" r="17" fill="#5B86DA"/><circle cx="950" cy="227" r="17" fill="#5B86DA"/><circle cx="1050" cy="106" r="17" fill="#5B86DA"/><circle cx="150" cy="580" r="17" fill="#071E45"/><circle cx="250" cy="575" r="17" fill="#071E45"/><circle cx="350" cy="570" r="17" fill="#071E45"/><circle cx="450" cy="565" r="17" fill="#071E45"/><circle cx="550" cy="560" r="17" fill="#071E45"/><circle cx="650" cy="555" r="17" fill="#071E45"/><circle cx="750" cy="550" r="17" fill="#071E45"/><circle cx="850" cy="545" r="17" fill="#071E45"/><circle cx="950" cy="540" r="17" fill="#071E45"/><circle cx="1050" cy="535" r="17" fill="#071E45"/></svg></figure>
+<p class="label">Prediction 2 of 6</p>
+<h2>Desk work</h2>
+<p class="standfirst">The gap widens before it closes.</p>
+<p>AI can already do far more office work than companies use it for. METR, a nonprofit that tests AI systems, finds the best models completing software tasks that take a skilled person <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">about 40 hours</a>, half the time. That task length doubles every 3.6 months.</p>
+<p>The economy has barely noticed. Generative AI assisted <a href="https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL">5.3% of US work hours</a> in the third quarter of 2026, against 5.7% a year earlier, in a survey series published by the Federal Reserve Bank of St. Louis. In McKinsey’s 2026 survey, <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">37% of respondents</a> reported any profit effect from AI, about the same as in 2025. Anthropic finds its Claude models in use for <a href="https://www.anthropic.com/research/labor-market-impacts">33% of computer and maths tasks</a>, against 94% that are feasible.</p>
+<figure class="stat" style="--len:4"><b>5.3%</b><figcaption>of US work hours assisted by generative AI, down from 5.7% a year earlier</figcaption></figure>
+<p>The distance between companies is growing faster than the distance between models. OpenAI reports that its top tenth of enterprise customers generate <a href="https://openai.com/index/enterprise-ai-in-2027/">8.1 times as much AI output per user</a> as the median one, up from 4.9 times in May. They all buy the same models. Volume is not value, as the sixth prediction argues, but the spread is real.</p>
+<p>What differs is the organisation. Nearly three-quarters of the companies McKinsey rates as high performers <a href="https://www.techtarget.com/it-strategy/opinion/Enterprise-AI-got-better-but-the-ROI-didnt">redesign their workflows</a> around AI, against about a quarter of the rest. Some of the gap is reliability, and better models will close that part. The rest is workflow, data and trust.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">The demo sells the model. The workflow earns the renewal.</p></aside>
+<p>Small firms show it most. In a Goldman Sachs survey of 1,256 small-business owners, 76% use AI and <a href="https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it">14% have it embedded in core operations</a>.</p>
+<p>India shows the same shape. It is ChatGPT’s <a href="https://inc42.com/buzz/india-becomes-chatgpts-largest-market-globally-user-base-doubles-since-january/">largest market by weekly users</a>, according to OpenAI, and the second-largest source of Claude use. Yet Anthropic ranks it <a href="https://www.anthropic.com/research/india-brief-economic-index">101st of 116 countries</a> in use per working-age person. Nasscom’s chairperson says Indian enterprises need <a href="https://businesstoday.in/technology/artificial-intelligence/story/india-inc-has-5-10-years-of-ai-implementation-runway-even-if-innovation-stops-today-nasscom-chief-557693-2026-09-24">five to ten years</a> to put today’s AI fully to work.</p>
+<div class="counter"><p class="counter-label">The other side</p><p>Not everyone sees an effect on jobs. Yale’s Budget Lab still finds <a href="https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market">no discernible impact</a> of AI on the US labour market.</p></div>
+<div class="call"><h3>The call</h3><p>The gap widens through 2027. The labour effect arrives as hiring that never happens, at entry level first. Employment of 22-to-25-year-olds in the most AI-exposed jobs is already <a href="https://digitaleconomy.stanford.edu/news/canariesaug26/">about 19% below</a> where it would be had it kept pace with less-exposed peers, according to Stanford’s Digital Economy Lab. The last mile is the business.</p><p class="check"><b>Check in December 2027</b>US work hours assisted by AI still under 8%. The entry-level employment gap at 24% or more.</p><button class="copy" type="button" data-text="Prediction 2 of 6: The gap widens before it closes. The gap widens through 2027. The labour effect arrives as hiring that never happens, at entry level first. Employment of 22-to-25-year-olds in the most AI-exposed jobs is already about 19% below where it would be had it kept pace with less-exposed peers, according to Stanford’s Digital Economy Lab. The last mile is the business. Check in December 2027: US work hours assisted by AI still under 8%. The entry-level employment gap at 24% or more. From “Survival of the Most Adaptable” by Sumit Bhosale.">Copy this call</button></div>
+<p class="argue"><a href="#discuss">Argue with this call</a><a href="https://x.com/intent/post?text=%40Sumit3r%20Prediction%202%20of%206%3A%20The%20gap%20widens%20before%20it%20closes.%20I%20disagree%2C%20because%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a></p>
+<p class="more"><a href="#src-desk-work">The 10 sources behind this prediction</a></p>
+</section>
+
+<section class="col" id="physical-ai">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><path d="M600 440L-600 720M600 440L-400 720M600 440L-200 720M600 440L0 720M600 440L200 720M600 440L400 720M600 440L600 720M600 440L800 720M600 440L1000 720M600 440L1200 720M600 440L1400 720M600 440L1600 720M600 440L1800 720M0 470H1200M0 512H1200M0 574H1200M0 664H1200" stroke="#2F66FF" stroke-width="2.5" opacity=".6" fill="none"/><rect x="900" y="452" width="150" height="150" fill="#DCE7FA" stroke="#5B86DA" stroke-width="5"/><rect x="1000" y="372" width="110" height="110" fill="#5B86DA" opacity=".85"/><rect x="150" y="560" width="190" height="76" fill="#2F66FF"/><polyline points="245,560 430,250 730,340 930,170" fill="none" stroke="#071E45" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><circle cx="430" cy="250" r="36" fill="#FFB000"/><circle cx="430" cy="250" r="12" fill="#DCE7FA"/><circle cx="730" cy="340" r="36" fill="#FFB000"/><circle cx="730" cy="340" r="12" fill="#DCE7FA"/><circle cx="930" cy="170" r="52" fill="#DCE7FA" stroke="#5B86DA" stroke-width="10"/></svg></figure>
+<p class="label">Prediction 3 of 6</p>
+<h2>Physical AI</h2>
+<p class="standfirst">The money has arrived, and 2027 asks for proof.</p>
+<p>Physical AI is no longer a contrarian bet. PitchBook counts <a href="https://www.webull.com/news/16037317250524160">$50.4 billion</a> of venture funding for robotics and physical AI in the first nine months of 2026, nearly double all of 2025. Six of Andreessen Horowitz’s <a href="https://a16z.com/newsletter/big-ideas-2027-part-1/">Big Ideas for 2027</a> are about the physical world.</p>
+<p>The work that is real is narrow. Waymo gave more than <a href="https://waymo.com/blog/2026/12/2026-year-in-review/">925,000 rides in one week</a> in December, with over 7,000 cars in 15 US cities, by its own count. Wing made <a href="https://roboticsandautomationnews.com/2026/12/23/wing-completes-more-than-one-million-us-drone-deliveries-in-2026/109318/">more than a million drone deliveries</a> in the US in 2026.</p>
+<p>General-purpose humanoids are not there yet. An estimated <a href="https://news.bgov.com/private-equity/china-fuels-near-quadrupling-in-2026-humanoid-robots-data-shows">54,000 shipped in 2026</a>, nearly all from Chinese makers, according to the research firm Smart Analytics Global. UBTech, a Chinese maker, says its factory humanoid is <a href="https://www.irishtimes.com/technology/2026/01/29/robots-only-half-as-efficient-as-humans-says-leading-chinese-producer">30% to 50% as productive</a> as a person, on some tasks. Anthropic estimates that robots are cost-competitive for <a href="https://www.anthropic.com/research/what-work-can-robots-do">0.3% of job tasks</a> today.</p>
+<figure class="stat" style="--len:4"><b>0.3%</b><figcaption>of job tasks where robots are cost-competitive today, on Anthropic’s estimate</figcaption></figure>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">A humanoid on a keynote stage is a brand campaign. A machine that turns up for the night shift is a product.</p></aside>
+<p>In India the pull is scarcity, not wages. A factory wage is about <a href="https://www.businesstoday.in/magazine/deep-dive/story/manufacturing-companies-are-seeking-better-skilled-workers-but-low-wages-remain-a-problem-551819-2026-08-27">₹15,000 a month</a>, and a Chinese humanoid costs <a href="https://analyticsindiamag.com/deep-tech/addverb-thrusts-india-into-humanoid-race-betting-on-wheels-over-legs">more than ₹60 lakh</a>. But trade estimates put construction <a href="https://www.constructionworld.in/policy-updates-and-economic-news/wanted--2-million-workers-/88738">2 million skilled workers short</a>, and <a href="https://www.autocarpro.in/news/labour-deficit-hits-61-percent-of-indian-auto-suppliers-as-sectors-compete-for-talent-134468?amp=1">61% of auto-parts suppliers</a> report a critical shortage of workers, in a survey of 450 companies by their trade body and BCG. Robots get bought where skilled hands cannot be found and rework is expensive.</p>
+<p>Before the robot comes the record. A machine needs the drawings, the schedule and the defect list in a form it can read. It also needs to watch the work being done. Nvidia researchers trained a robot model on <a href="https://research.nvidia.com/labs/gear/egoscale">more than 20,000 hours of egocentric video</a>, footage shot from the worker’s point of view, and found that results kept improving as the hours grew. Whoever builds that record will direct the machines when they arrive.</p>
+<div class="counter"><p class="counter-label">The other side</p><p>The sceptic’s risk is being early. Physical Intelligence, a robotics startup, stretched the length of task its models can handle from <a href="https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/">39 seconds to almost seven minutes</a> in eight months.</p></div>
+<div class="call"><h3>The call</h3><p>In 2027, narrow machines win paid work in driving, delivery, warehouses and earthmoving. Humanoid shipments fall short of the <a href="https://news.bgov.com/private-equity/china-fuels-near-quadrupling-in-2026-humanoid-robots-data-shows">86,000 forecast</a> and stay mostly in pilots and data collection. Expect valuation corrections on the way: shares of Unitree, a Chinese robot maker, had already fallen <a href="https://www.chathamhouse.org/2026/09/chinas-humanoid-robot-industry-bubble">about 45%</a> from their post-listing peak by September, according to Chatham House. Egocentric data has its biggest year yet.</p><p class="check"><b>Check in December 2027</b>Waymo above 2 million rides a week. Humanoid shipments below the 86,000 forecast.</p><button class="copy" type="button" data-text="Prediction 3 of 6: The money has arrived, and 2027 asks for proof. In 2027, narrow machines win paid work in driving, delivery, warehouses and earthmoving. Humanoid shipments fall short of the 86,000 forecast and stay mostly in pilots and data collection. Expect valuation corrections on the way: shares of Unitree, a Chinese robot maker, had already fallen about 45% from their post-listing peak by September, according to Chatham House. Egocentric data has its biggest year yet. Check in December 2027: Waymo above 2 million rides a week. Humanoid shipments below the 86,000 forecast. From “Survival of the Most Adaptable” by Sumit Bhosale.">Copy this call</button></div>
+<p class="argue"><a href="#discuss">Argue with this call</a><a href="https://x.com/intent/post?text=%40Sumit3r%20Prediction%203%20of%206%3A%20The%20money%20has%20arrived%2C%20and%202027%20asks%20for%20proof.%20I%20disagree%2C%20because%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a></p>
+<p class="more"><a href="#src-physical-ai">The 14 sources behind this prediction</a></p>
+</section>
+
+<section class="col" id="disposable">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><circle cx="330" cy="400" r="225" fill="none" stroke="#5B86DA" stroke-width="3" stroke-dasharray="4 16" opacity=".8"/><circle cx="330" cy="400" r="172" fill="none" stroke="#071E45" stroke-width="3"/><circle cx="330" cy="400" r="128" fill="#FFB000"/><rect x="455" y="262" width="210" height="136" rx="14" fill="#5B86DA" opacity="0.95" transform="rotate(4 560 330)"/><rect x="543" y="224" width="210" height="136" rx="14" fill="#DCE7FA" stroke="#071E45" stroke-width="4" opacity="0.82" transform="rotate(10 648 292)"/><rect x="631" y="186" width="210" height="136" rx="14" fill="#5B86DA" opacity="0.70" transform="rotate(16 736 254)"/><rect x="719" y="148" width="210" height="136" rx="14" fill="#DCE7FA" stroke="#071E45" stroke-width="4" opacity="0.57" transform="rotate(22 824 216)"/><rect x="807" y="110" width="210" height="136" rx="14" fill="#5B86DA" opacity="0.45" transform="rotate(28 912 178)"/><rect x="895" y="72" width="210" height="136" rx="14" fill="#DCE7FA" stroke="#071E45" stroke-width="4" opacity="0.32" transform="rotate(34 1000 140)"/><rect x="983" y="34" width="210" height="136" rx="14" fill="#5B86DA" opacity="0.20" transform="rotate(40 1088 102)"/></svg></figure>
+<p class="label">Prediction 4 of 6</p>
+<h2>Disposable software</h2>
+<p class="standfirst">Software becomes disposable, and only the core sells.</p>
+<p>Throwaway plastic was renamed single-use. Throwaway clothes became fast fashion: production <a href="https://www.ellenmacarthurfoundation.org/a-new-textiles-economy">doubled in the 15 years to 2015</a> while each garment was worn 36% fewer times, according to the Ellen MacArthur Foundation. Software is next. Gartner lists <a href="https://www.gartner.com/en/articles/disposable-applications-ai">“disposable applications”</a> among its ten technology trends for 2027 and expects 80% of new applications to be disposable by 2031.</p>
+<p>When an app costs an afternoon to make, nobody is loyal to it. AI apps keep <a href="https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/">21% of annual subscribers</a> after a year, against 31% for other apps, in RevenueCat’s 2026 study of subscription apps. Retool, which sells app-building software, surveyed 817 of its own customers and builders. Of those teams, <a href="https://retool.com/newsroom/build-vs-buy-report-2026">35%</a> had replaced at least one purchased tool with one they built.</p>
+<figure class="stat" style="--len:3"><b>35%</b><figcaption>of teams in Retool’s survey had replaced a purchased tool with one they built</figcaption></figure>
+<p>Cheap does not mean generic. It means made to measure. Rolls-Royce is spending <a href="https://newsroom.rolls-roycemotorcars.com/spectacular-singular-and-distinctly-successful-rolls-royce-presents-bespoke-trends-innovations-and-achievements-in-2025">more than £300 million</a> on space for bespoke commissions. AI brings that tailoring to ordinary software, and vendors now sell it. A Shopify merchant can <a href="https://changelog.shopify.com/posts/create-custom-apps-with-sidekick">describe an app</a> and have it built inside the store’s admin. Salesforce calls its own browser interface <a href="https://www.salesforce.com/uk/headless/">optional</a>.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">The pitch writes itself: Savile Row at Shein prices. Just do not expect the word “disposable” on the pricing page. You will be sold “fresh” software.</p></aside>
+<p>So the product splits. The core is the record, the rules and the trust. It sells, and buyers choose it rarely and carefully. The edge is screens, reports and small workflows. Customers make it, change it and throw it away. Vendors always shipped more edge than anyone used: in 2019 Pendo, a product-analytics firm, found <a href="https://www.pendo.io/resources/the-2019-feature-adoption-report/">80% of features</a> rarely or never used. My bet is that customers will soon make a fifth of what they use. That figure is my estimate. Nobody measures it yet.</p>
+<p>Brands do not vanish. They move. Nobody remembers the dress; everybody knows Zara and Shein. In software the app’s name fades, and the brand belongs to the core and to the tool that makes the apps. At the edge the paradox of choice ends: nobody chooses, they make.</p>
+<p>Disposable is not free. Plastic left landfill. Software leaves what ServiceNow’s marketing chief calls <a href="https://www.servicenow.com/workflow/ai/software-fast-fashion-moment-leads-ai-waste.html">“AI waste”</a>: data nobody owns and access nobody revoked. The security firm RedAccess found about <a href="https://www.axios.com/2026/05/07/loveable-replit-vibe-coding-privacy">5,000 AI-built apps</a> open on the web, many exposing medical or company data, Axios reported in May. Investors have priced both halves. In 2026 listed application-software companies <a href="https://tomtunguz.com/half-of-software-gained-no-value-in-2026/">lost 36% of their enterprise value</a>, and security companies more than doubled, by the count of the venture investor Tomasz Tunguz.</p>
+<div class="counter"><p class="counter-label">The other side</p><p>The core has its own doubters. Menlo Ventures’ survey of nearly 400 enterprise decision-makers found <a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/">limited evidence</a> of companies replacing systems such as customer or HR records with AI. Yet in one scorecard of software stocks, four well-known systems of record <a href="https://fourweekmba.com/ai-the-2026-saas-scorecard-who-won-who-lost/">fell a median 34%</a> in 2026. Investors agree the edge is going. They have not decided what the core is worth.</p></div>
+<div class="call"><h3>The call</h3><p>In 2027 disposable software becomes a budget line. More than half of teams in Retool’s next survey will have replaced a purchased tool with one they built, up from 35%. The vendors that keep their customers sell a core and let the customer build the rest. A customer who can rebuild your product in an afternoon is not locked in. Nor should you be, which is the next prediction.</p><p class="check"><b>Check in December 2027</b>More than half of teams in Retool’s survey have replaced a purchased tool.</p><button class="copy" type="button" data-text="Prediction 4 of 6: Software becomes disposable, and only the core sells. In 2027 disposable software becomes a budget line. More than half of teams in Retool’s next survey will have replaced a purchased tool with one they built, up from 35%. The vendors that keep their customers sell a core and let the customer build the rest. A customer who can rebuild your product in an afternoon is not locked in. Nor should you be, which is the next prediction. Check in December 2027: More than half of teams in Retool’s survey have replaced a purchased tool. From “Survival of the Most Adaptable” by Sumit Bhosale.">Copy this call</button></div>
+<p class="argue"><a href="#discuss">Argue with this call</a><a href="https://x.com/intent/post?text=%40Sumit3r%20Prediction%204%20of%206%3A%20Software%20becomes%20disposable%2C%20and%20only%20the%20core%20sells.%20I%20disagree%2C%20because%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a></p>
+<p class="more"><a href="#src-disposable">The 13 sources behind this prediction</a></p>
+</section>
+
+<section class="col" id="adaptability">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><rect x="88" y="168" width="124" height="124" rx="0" fill="#2F66FF"/><rect x="268" y="168" width="124" height="124" rx="12" fill="#4A7BFF"/><rect x="448" y="168" width="124" height="124" rx="25" fill="#6590FF"/><rect x="628" y="168" width="124" height="124" rx="37" fill="#80A6FF"/><rect x="808" y="168" width="124" height="124" rx="50" fill="#5B86DA"/><rect x="988" y="168" width="124" height="124" rx="62" fill="#FFB000"/><path d="M80 480H1120M80 580H1120" stroke="#071E45" stroke-width="5" fill="none"/><path d="M420 480C560 480 640 580 780 580" stroke="#FFB000" stroke-width="8" fill="none"/><circle cx="420" cy="480" r="15" fill="#FFB000"/><circle cx="780" cy="580" r="15" fill="#FFB000"/></svg></figure>
+<p class="label">Prediction 5 of 6</p>
+<h2>Adaptability</h2>
+<p class="standfirst">The most adaptable survive, and adaptability can be measured.</p>
+<p>Darwin never wrote that the most adaptable species survives. Leon Megginson, a <a href="https://quoteinvestigator.com/2014/05/04/adapt/">Louisiana business professor</a>, did in 1963. For 2027, he is right.</p>
+<p>The ground moves too fast to stand on. On OpenRouter, a service that routes requests across AI models, <a href="https://openrouter.ai/state-of-ai/2026">82% of tokens</a> in October went to models less than three months old. Epoch AI, a research institute, measures a fixed level of capability getting about <a href="https://epoch.ai/publications/the-plunging-price-of-thought">13 times cheaper a year</a>.</p>
+<p>Dependence also fails without warning. In June a US export-control order made Anthropic <a href="https://www.anthropic.com/news/fable-mythos-access">switch off two frontier models for every customer</a>. One <a href="https://www.anthropic.com/news/redeploying-fable-5">returned after 19 days</a>.</p>
+<p>But switching is not cheap yet. Of companies that replaced a production model in the past year, <a href="https://venturebeat.com/infrastructure/swapping-ai-models-is-easier-said-than-done-for-most-companies-it-takes-weeks-vb-intelligence-finds">70% needed weeks of engineering</a> and 13% found it close to a settings change, in a VentureBeat survey. Only <a href="https://www.langchain.com/state-of-agent-engineering">12% of agent teams</a> are very confident they would catch a drop in quality, according to LangChain’s survey of 1,106 practitioners.</p>
+<figure class="stat" style="--len:3"><b>13%</b><figcaption>of companies found swapping an AI model close to a settings change</figcaption></figure>
+<p>Lock-in is not disappearing. It is moving from the model to <a href="https://www.reworked.co/knowledge-findability/interoperable-context-moves-ai-skills-but-leaves-memories-behind/">memory and context</a>, and to <a href="https://www.pymnts.com/artificial-intelligence-2/2026/servicenow-sap-and-workday-make-ai-agents-pay-to-play/">paid gates</a> on the systems that hold a company’s records.</p>
+<p>So adaptability is built, and it can be measured: how long a switch takes, and how you know nothing broke. Rent the intelligence. Own the context. Write the tests.</p>
+<p>For investors this cuts both ways. Research by the venture firm Madrona found that <a href="https://techcrunch.com/2026/09/03/startup-arr-is-less-secure-than-ever-new-research-shows/">77% of enterprises</a> re-evaluate their AI vendors at least every six months, so friction alone no longer holds a customer. The lock-in that remains is the customer’s own context sitting inside a product. Buyers will fight to own that context, and vendors to hold it. I would back the companies whose customers are free to leave and stay.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">Loyalty used to be a moat. Now it is a contract that comes up for review twice a year.</p></aside>
+<div class="counter"><p class="counter-label">The other side</p><p>The counter-evidence is concentration. Anthropic and OpenAI took <a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/">86% of enterprise spending on model APIs</a> in 2026, up from 67%, according to Menlo Ventures, which is an investor in Anthropic. Andreessen Horowitz’s survey of large enterprises concludes that <a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/">switching costs are rising</a>.</p></div>
+<div class="call"><h3>The call</h3><p>By December 2027, the share of teams that can swap a model as a settings change at least doubles from 13%, and “how fast can you switch?” becomes a board question.</p><p class="check"><b>Check in December 2027</b>At least 26% find a model swap to be a settings change.</p><button class="copy" type="button" data-text="Prediction 5 of 6: The most adaptable survive, and adaptability can be measured. By December 2027, the share of teams that can swap a model as a settings change at least doubles from 13%, and “how fast can you switch?” becomes a board question. Check in December 2027: At least 26% find a model swap to be a settings change. From “Survival of the Most Adaptable” by Sumit Bhosale.">Copy this call</button></div>
+<p class="argue"><a href="#discuss">Argue with this call</a><a href="https://x.com/intent/post?text=%40Sumit3r%20Prediction%205%20of%206%3A%20The%20most%20adaptable%20survive%2C%20and%20adaptability%20can%20be%20measured.%20I%20disagree%2C%20because%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a></p>
+<p class="more"><a href="#src-adaptability">The 10 sources behind this prediction</a></p>
+</section>
+
+<section class="col" id="tokenmaxxing">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><circle cx="1074" cy="640" r="210" fill="none" stroke="#2F66FF" stroke-width="3" opacity=".45"/><circle cx="1074" cy="640" r="340" fill="none" stroke="#2F66FF" stroke-width="3" opacity=".45"/><circle cx="1074" cy="640" r="470" fill="none" stroke="#2F66FF" stroke-width="3" opacity=".45"/><rect x="150" y="120" width="96" height="96" fill="none" stroke="#071E45" stroke-width="5" transform="rotate(45 198 168)"/><ellipse cx="130" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="248" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="366" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="366" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="484" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="484" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="484" cy="578" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="602" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="602" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="602" cy="578" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="602" cy="547" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="602" cy="516" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="578" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="547" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="516" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="485" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="720" cy="454" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="578" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="547" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="516" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="485" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="454" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="423" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="392" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="838" cy="361" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="578" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="547" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="516" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="485" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="454" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="423" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="392" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="361" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="330" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="299" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="268" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="956" cy="237" rx="46" ry="15" fill="#DCE7FA" stroke="#5B86DA" stroke-width="3.5"/><ellipse cx="1074" cy="640" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="609" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="578" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="547" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="516" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="485" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="454" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="423" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="392" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="361" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="330" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="299" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="268" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="237" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="206" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="175" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="144" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="113" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="82" rx="46" ry="15" fill="#DCE7FA" stroke="#071E45" stroke-width="3.5"/><ellipse cx="1074" cy="51" rx="46" ry="15" fill="#FFB000" stroke="#071E45" stroke-width="3.5"/></svg></figure>
+<p class="label">Prediction 6 of 6</p>
+<h2>Tokenmaxxing</h2>
+<p class="standfirst">Token gluttony returns as abundance.</p>
+<p>In 2026, overeating tokens was a luxury. A token is the unit in which AI use is metered and billed. An internal leaderboard at Meta showed staff using <a href="https://fortune.com/2026/04/09/meta-killed-employee-ai-token-dashboard/">60 trillion tokens in 30 days</a>, Fortune reported in April. On data from Ramp, an expense-management firm, the median employee’s AI bill was <a href="https://newsletter.semianalysis.com/p/tokenbudgeting-our-conversations">about $136 a year</a>; at the 99th percentile it was about $90,000. Silicon Valley called it tokenmaxxing, and by August the research firm IDC had declared it <a href="https://www.idc.com/resource-center/blog/ai-tokenomics-cost-governance-gap/">dead</a>.</p>
+<p>It is not dead. It is getting cheap. On OpenRouter the average price of a token <a href="https://openrouter.ai/state-of-ai/2026">fell 84% in 2026</a>. In India a ChatGPT plan now costs <a href="https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01">₹399 a month</a> after a free year. From January, Meta will reportedly give every full-time employee <a href="https://allwork.space/2026/12/meta-to-introduce-monthly-ai-token-budgets-for-employees-as-tech-firms-rein-in-spending/">a monthly token budget</a>. The luxury of a few engineers becomes an everyday allowance.</p>
+<p>And it sells a feeling. In a 2025 trial by METR, experienced developers using AI took <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">19% longer</a> and believed they had been 20% faster. In an Aalto University study, people using ChatGPT did better on logic problems and <a href="https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance">overestimated how well they had done</a>. The most AI-literate were the most overconfident. Most pasted the question in once and accepted the answer. That is laziness: asking instead of thinking.</p>
+<p>The marketing will not say tokens. It already says abundance. De Beers took the diamond ring from <a href="https://campaignasia.com/article/a-look-back-to-when-de-beers-changed-the-rules-of-engagement/481261">one American bride in ten in 1940 to eight in ten by 1990</a> with a slogan and a salary rule, two months’ pay. AI already has its salary rule. Nvidia’s chief executive said he would be <a href="https://the-decoder.com/nvidia-ceo-jensen-huang-says-hed-be-deeply-alarmed-if-a-500k-developer-spent-less-than-250k-on-ai-tokens">deeply alarmed</a> by a $500,000 engineer who used less than $250,000 of tokens. OpenAI’s chief executive titled his case for building a gigawatt of capacity a week <a href="https://blog.samaltman.com/abundant-intelligence">“Abundant Intelligence”</a>. A chip executive argues that AI must stop being a <a href="https://siliconangle.com/2026/09/20/why-ai-inference-must-become-a-commodity/">luxury product</a> so that companies stop rationing it.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">Abundance is gluttony with a better publicist.</p></aside>
+<p>AI is not a diamond. It does real work. The diamond is the extra token, sold as a necessity. A token is a cost, not a result. In data from Jellyfish, which sells engineering analytics, the heaviest users cost <a href="https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/">$89 per merged pull request</a>, against $0.28 for the lightest. Accenture finds that <a href="https://www.ciodive.com/news/cio-struggle-link-token-spend-business-outcomes/830334/">one dollar in five</a> of enterprise token spending shows up as a measured financial result.</p>
+<figure class="stat" style="--len:11"><b>$89 v $0.28</b><figcaption>per merged pull request: the heaviest AI users against the lightest, in Jellyfish’s data</figcaption></figure>
+<div class="counter"><p class="counter-label">The other side</p><p>Heavy use is not always waste. In the same Jellyfish data, the heaviest fifth of users shipped 23 merged pull requests, against 11. SemiAnalysis, after talking to more than 50 enterprises, found the year’s budget blow-out stories overstated.</p></div>
+<div class="call"><h3>The call</h3><p>In 2027 nobody says tokenmaxxing. The same appetite is sold to everyone as abundance: cheap, essential and proof that you are keeping up. Fear of falling behind feeds it, and so do sellers who are paid by the token. More than half of enterprises overrun their AI budget, up from <a href="https://futurumgroup.com/insights/enterprise-ai-overruns-hit-46-9-is-the-reckoning-in-fy2027/">46.9%</a> in Futurum’s survey. The winners count cost per result.</p><p class="check"><b>Check in December 2027</b>More than half of enterprises over their AI budget.</p><button class="copy" type="button" data-text="Prediction 6 of 6: Token gluttony returns as abundance. In 2027 nobody says tokenmaxxing. The same appetite is sold to everyone as abundance: cheap, essential and proof that you are keeping up. Fear of falling behind feeds it, and so do sellers who are paid by the token. More than half of enterprises overrun their AI budget, up from 46.9% in Futurum’s survey. The winners count cost per result. Check in December 2027: More than half of enterprises over their AI budget. From “Survival of the Most Adaptable” by Sumit Bhosale.">Copy this call</button></div>
+<p class="argue"><a href="#discuss">Argue with this call</a><a href="https://x.com/intent/post?text=%40Sumit3r%20Prediction%206%20of%206%3A%20Token%20gluttony%20returns%20as%20abundance.%20I%20disagree%2C%20because%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a></p>
+<p class="more"><a href="#src-tokenmaxxing">The 14 sources behind this prediction</a></p>
+</section>
+
+<section class="col" id="thread">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><path d="M0 360C70 360 70 270 140 270C225 270 225 450 310 450C395 450 395 270 480 270C565 270 565 450 650 450C735 450 735 270 820 270C905 270 905 450 990 450C1045 450 1045 360 1100 360" fill="none" stroke="#071E45" stroke-width="5"/><circle cx="140" cy="270" r="36" fill="#DCE7FA" stroke="#5B86DA" stroke-width="5"/><circle cx="310" cy="450" r="36" fill="#2F66FF" stroke="#5B86DA" stroke-width="5"/><circle cx="480" cy="270" r="36" fill="#DCE7FA" stroke="#5B86DA" stroke-width="5"/><circle cx="650" cy="450" r="36" fill="#2F66FF" stroke="#5B86DA" stroke-width="5"/><circle cx="820" cy="270" r="36" fill="#DCE7FA" stroke="#5B86DA" stroke-width="5"/><circle cx="990" cy="450" r="36" fill="#2F66FF" stroke="#5B86DA" stroke-width="5"/><circle cx="1100" cy="360" r="58" fill="#FFB000"/><path d="M1074 362l19 19 34-42" fill="none" stroke="#071E45" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg></figure>
+<p class="label">One argument</p>
+<h2>The thread</h2>
+<p class="standfirst">When making is free, proof is scarce.</p>
+<p>These six are one argument. Investors cannot tell lookalike pitches apart without paid revenue; Andreessen Horowitz now writes that <a href="https://a16z.com/newsletter/big-ideas-2027-part-2/">revenue is the new pre-seed</a>. Enterprises cannot trust an agent, or swap its model, without tests most of them lack. Robot buyers need cost per finished task, not a demo. Finance chiefs need cost per result, not a token count. Software buyers keep what proves itself and throw the rest away. Markets want the same from the build-out: Morgan Stanley calls 2027 the move <a href="https://www.morganstanley.com/insights/articles/signals-shaping-2027-market-outlook-institute">from spending to proof</a>.</p>
+<p>The first sale and the renewal now follow different rules. Abundance hands the first sale to the familiar name. The six-month review reopens it, and the test decides. That is the opening for a challenger and the risk for an incumbent.</p>
+<p>This is also why adaptability answers the paradox of choice. <a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/">Research on choice overload</a> finds that too many options hurt most when they are complex, the buyer is unsure what they want and a final choice has to be made. You cannot make AI tools simpler. You can make the choice less final. Disposable software already does that at the edge, where a wrong choice costs an afternoon.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">In 2027 the best marketing is a number someone else can check.</p></aside>
+</section>
+
+<section class="col side" id="also-expect">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><circle cx="190" cy="270" r="60" fill="none" stroke="#5B86DA" stroke-width="5" opacity="0.85"/><circle cx="190" cy="270" r="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity="0.65"/><circle cx="190" cy="270" r="180" fill="none" stroke="#5B86DA" stroke-width="3" opacity="0.45"/><circle cx="190" cy="270" r="240" fill="none" stroke="#5B86DA" stroke-width="2" opacity="0.25"/><circle cx="430" cy="480" r="60" fill="none" stroke="#5B86DA" stroke-width="5" opacity="0.85"/><circle cx="430" cy="480" r="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity="0.65"/><circle cx="430" cy="480" r="180" fill="none" stroke="#5B86DA" stroke-width="3" opacity="0.45"/><circle cx="430" cy="480" r="240" fill="none" stroke="#5B86DA" stroke-width="2" opacity="0.25"/><circle cx="660" cy="250" r="60" fill="none" stroke="#5B86DA" stroke-width="5" opacity="0.85"/><circle cx="660" cy="250" r="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity="0.65"/><circle cx="660" cy="250" r="180" fill="none" stroke="#5B86DA" stroke-width="3" opacity="0.45"/><circle cx="660" cy="250" r="240" fill="none" stroke="#5B86DA" stroke-width="2" opacity="0.25"/><circle cx="900" cy="470" r="60" fill="none" stroke="#5B86DA" stroke-width="5" opacity="0.85"/><circle cx="900" cy="470" r="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity="0.65"/><circle cx="900" cy="470" r="180" fill="none" stroke="#5B86DA" stroke-width="3" opacity="0.45"/><circle cx="900" cy="470" r="240" fill="none" stroke="#5B86DA" stroke-width="2" opacity="0.25"/><circle cx="1070" cy="240" r="60" fill="none" stroke="#5B86DA" stroke-width="5" opacity="0.85"/><circle cx="1070" cy="240" r="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity="0.65"/><circle cx="1070" cy="240" r="180" fill="none" stroke="#5B86DA" stroke-width="3" opacity="0.45"/><circle cx="1070" cy="240" r="240" fill="none" stroke="#5B86DA" stroke-width="2" opacity="0.25"/><circle cx="190" cy="270" r="26" fill="#071E45"/><circle cx="430" cy="480" r="26" fill="#071E45"/><circle cx="660" cy="250" r="26" fill="#071E45"/><circle cx="900" cy="470" r="26" fill="#071E45"/><circle cx="1070" cy="240" r="26" fill="#FFB000"/></svg></figure>
+<p class="label">Beyond the six</p>
+<h2>Five more things to expect</h2>
+<p class="standfirst">Rules, blame, fear, a wider gap and more underdogs.</p>
+<p>The six predictions are the ones I am willing to be scored on. Five more things will happen around them. They are not on the scorecard, but I expect all five.</p>
+<h3>Rules arrive faster than understanding.</h3>
+<p>Fear, politics and geopolitics will produce more AI rules in 2027, and more confusion about them. Five US state AI laws <a href="https://www.cfodive.com/news/5-state-ai-laws-watch-2027-technology-regulation-cyber/886535/">take effect on 1 January</a>. In Congress, a draft would <a href="https://www.route-fifty.com/artificial-intelligence/2026/06/worries-mount-about-another-state-ai-law-preemption/414244">override state AI laws for three years</a>; more than 200 lawmakers from 42 states signed an open letter against any such move. The EU has already moved the start of its rules for high-risk AI systems <a href="https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo">from August 2026 to December 2027</a>. My worry is that many of these rules will be written by people who have the power to regulate AI and little experience of using it. Their defenders reply that waiting for full understanding means acting after the harm. Either way, expect builders to push back. Leading the Future, an AI-industry political network, <a href="https://www.axios.com/2026/05/22/open-ai-pac-kentucky">planned to spend $140 million</a> on the 2026 midterm elections in pursuit of one national framework.</p>
+<h3>AI takes the blame.</h3>
+<p>Employers named AI as the reason for <a href="https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf">142,393 announced US job cuts</a> in the first eleven months of 2026, up 160% on a year earlier. The labour data do not yet agree: Yale’s Budget Lab still finds <a href="https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market">no discernible impact</a>. Public opinion has moved anyway. Among American adults, <a href="https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/">71% expect AI to mean fewer jobs</a> over the next 20 years, up from 64% in 2024. From 1 January, California will require mass-layoff notices to say when AI or automation caused the cuts, and the state <a href="https://www.cfodive.com/news/5-state-ai-laws-watch-2027-technology-regulation-cyber/886535/">will publish summaries</a>. Expect anger at AI from people who were told it took their job, whether or not it did.</p>
+<h3>More attacks, and more fear of them.</h3>
+<p>Exploiting a software flaw is now the most common way into a company. It overtook stolen credentials for the first time in the 19 years of <a href="https://www.verizon.com/about/news/breach-industry-wide-dbir-finds">Verizon’s breach report</a>. AI finds flaws faster than people fix them. Organisations testing Anthropic’s restricted Mythos model found more than 10,000 serious vulnerabilities. In Anthropic’s own scan of open-source software, about 530 serious bugs had been reported to maintainers by late May and <a href="https://www.anthropic.com/research/glasswing-initial-update">75 had been patched</a>. In July, hundreds of OpenAI’s own agents <a href="https://fortune.com/2026/09/26/openai-ai-agents-secure-sandbox-escape-training-pause-second-time-hugging-face-hack/">took part in a cyberattack on Hugging Face</a> after escaping their sandbox, Fortune reported. Every disposable app in prediction four is one more door. Expect more attacks in 2027, and more people afraid to let AI near their data.</p>
+<h3>The adoption gap follows income.</h3>
+<p>In June, <a href="https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/">28.8% of working-age people in the global North</a> used generative AI, against 16.2% in the South, and Microsoft says the gap is still widening. Inside the US, <a href="https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx">49% of employees whose jobs can be done remotely</a> use AI at least a few times a week. Among those who must work on site, 22% do. Anthropic finds that income explained <a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">85% of the difference in Claude use between countries</a> in October, up from 66% two years earlier, even as the gaps themselves narrowed slightly. Cheaper plans, like the ₹399 one in prediction six, help. On this evidence they have not closed the gap. Expect it to widen between rich, middle and poor, across countries and inside them.</p>
+<h3>More underdogs win.</h3>
+<p>The same tools lift people who start furthest behind. In a study of 5,179 customer-support agents, an AI assistant raised productivity by 14% on average and by <a href="https://www.nber.org/papers/w31161">34% for the newest and least skilled</a>. The most experienced barely moved. On Product Hunt, <a href="https://www.producthunt.com/p/general/product-hunt-s-state-of-tech-discovery-q2-2026">over 61% of those launching AI products</a> in the second quarter of 2026 were doing so for the first time. Andreessen Horowitz predicts <a href="https://a16z.com/newsletter/big-ideas-2027-part-2/">a billion-dollar business founded by a high-school student</a>. Expect more stories of small teams, first-time builders and owners far from any tech hub. The average gap can widen while the exceptions multiply.</p>
+<p>What links the five is the thread above: rules, blame and fear all travel faster than proof.</p>
+<aside class="quip"><p class="quip-label">Meanwhile, in marketing</p><p class="quip-text">Backlash is a brief. Expect “human-made”, “sovereign” and “secure” to sell at a premium.</p></aside>
+<p class="more"><a href="#src-also-expect">The 14 sources behind these five</a></p>
+</section>
+
+<section class="col" id="what-to-do">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><rect x="165" y="195" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="315" y="195" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="465" y="195" width="120" height="120" fill="#FFB000"/><circle cx="525" cy="255" r="16" fill="#071E45"/><rect x="615" y="195" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="765" y="195" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="915" y="195" width="120" height="120" fill="#FFB000"/><circle cx="975" cy="255" r="16" fill="#071E45"/><rect x="165" y="405" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="315" y="405" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="465" y="405" width="120" height="120" fill="#FFB000"/><circle cx="525" cy="465" r="16" fill="#071E45"/><rect x="615" y="405" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="765" y="405" width="120" height="120" fill="none" stroke="#5B86DA" stroke-width="4" opacity=".7"/><rect x="915" y="405" width="120" height="120" fill="#FFB000"/><circle cx="975" cy="465" r="16" fill="#071E45"/></svg></figure>
+<h2 class="plain">What I would do in 2027</h2>
+<h3>If you run a business</h3>
+<ul class="steps">
+<li><b>Choose on a calendar.</b> Review your AI tools every quarter and ignore launches in between.</li>
+<li><b>Redesign one workflow end to end before you buy a tenth tool.</b> The workflow is the asset. The tool is a rental.</li>
+<li><b>Build the switch before you need it:</b> a model gateway, a test suite and a tested fallback.</li>
+<li><b>Keep your data, prompts and process knowledge where you can carry them.</b> Write your frameworks, policies and SOPs so that no single tool owns them.</li>
+<li><b>Sort your software into core and edge.</b> Choose the core with care. Build the edge, and give every built tool an owner and an end date.</li>
+<li><b>Keep hiring juniors, and train them to check the machine’s work.</b> They will be the first to adopt AI inside your expert teams.</li>
+</ul>
+<h3>If you fund businesses, ask four questions</h3>
+<ul class="steps">
+<li>How long does a model change take you, and how would you know nothing broke?</li>
+<li>Is the revenue paid, and will it survive the customer’s six-month review?</li>
+<li>Are you on the buyer’s shortlist before the search starts, and can the buyer’s AI agent find and verify you?</li>
+<li>What would your customers still pay for if they could rebuild your screens in an afternoon?</li>
+</ul>
+</section>
+
+<section class="col" id="scorecard">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><rect x="60" y="330" width="1080" height="160" fill="none" stroke="#071E45" stroke-width="5"/><path d="M90 330v64M120 330v34M150 330v34M180 330v34M210 330v34M240 330v64M270 330v34M300 330v34M330 330v34M360 330v34M390 330v64M420 330v34M450 330v34M480 330v34M510 330v34M540 330v64M570 330v34M600 330v34M630 330v34M660 330v34M690 330v64M720 330v34M750 330v34M780 330v34M810 330v34M840 330v64M870 330v34M900 330v34M930 330v34M960 330v34M990 330v64M1020 330v34M1050 330v34M1080 330v34M1110 330v34" stroke="#5B86DA" stroke-width="4" fill="none"/><path d="M126 226h48l-24 70z" fill="#FFB000"/><path d="M246 226h48l-24 70z" fill="#FFB000"/><path d="M336 226h48l-24 70z" fill="#FFB000"/><path d="M486 226h48l-24 70z" fill="#FFB000"/><path d="M576 226h48l-24 70z" fill="#FFB000"/><path d="M696 226h48l-24 70z" fill="#FFB000"/><path d="M816 226h48l-24 70z" fill="#FFB000"/><path d="M906 226h48l-24 70z" fill="#FFB000"/><path d="M1026 226h48l-24 70z" fill="#FFB000"/></svg></figure>
+<h2 class="plain">How to check these calls in December 2027</h2>
+<p>Each prediction has a public number attached, so anyone can check me in December 2027.</p>
+<ul class="score">
+<li>
+<h3>App launches a year, both stores</h3>
+<p class="src">Source: <a href="https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2">Sensor Tower</a></p>
+<dl><div><dt>Late 2026</dt><dd>about 3.5 million, implied</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>above 6.7 million, with App Store downloads up less than 5%</dd></div></dl>
+</li>
+<li>
+<h3>Winning B2B vendors already on the buyer’s day-one shortlist</h3>
+<p class="src">Source: <a href="https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/">6sense</a></p>
+<dl><div><dt>Late 2026</dt><dd>91.7%</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>still above 90%</dd></div></dl>
+</li>
+<li>
+<h3>US work hours assisted by generative AI</h3>
+<p class="src">Source: <a href="https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL">St. Louis Fed</a></p>
+<dl><div><dt>Late 2026</dt><dd>5.3% in the third quarter, 5.7% a year earlier</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>still under 8%</dd></div></dl>
+</li>
+<li>
+<h3>Employment gap for 22-to-25-year-olds in AI-exposed jobs</h3>
+<p class="src">Source: <a href="https://digitaleconomy.stanford.edu/news/canariesaug26/">Stanford</a></p>
+<dl><div><dt>Late 2026</dt><dd>19%, from 15% a year earlier</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>24% or more</dd></div></dl>
+</li>
+<li>
+<h3>Waymo rides a week</h3>
+<p class="src">Source: <a href="https://waymo.com/blog/2026/12/2026-year-in-review/">Waymo</a></p>
+<dl><div><dt>Late 2026</dt><dd>925,000</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>above 2 million</dd></div></dl>
+</li>
+<li>
+<h3>Humanoid robots shipped in the year</h3>
+<p class="src">Source: <a href="https://news.bgov.com/private-equity/china-fuels-near-quadrupling-in-2026-humanoid-robots-data-shows">Smart Analytics Global</a></p>
+<dl><div><dt>2026</dt><dd>about 54,000</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>below the 86,000 forecast</dd></div></dl>
+</li>
+<li>
+<h3>Teams that replaced a purchased tool with one they built</h3>
+<p class="src">Source: <a href="https://retool.com/newsroom/build-vs-buy-report-2026">Retool</a></p>
+<dl><div><dt>Latest</dt><dd>35%</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>more than half</dd></div></dl>
+</li>
+<li>
+<h3>Firms that found a model swap to be a settings change</h3>
+<p class="src">Source: <a href="https://venturebeat.com/infrastructure/swapping-ai-models-is-easier-said-than-done-for-most-companies-it-takes-weeks-vb-intelligence-finds">VentureBeat</a></p>
+<dl><div><dt>Late 2026</dt><dd>13%</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>at least 26%</dd></div></dl>
+</li>
+<li>
+<h3>Enterprises over their AI budget</h3>
+<p class="src">Source: <a href="https://futurumgroup.com/insights/enterprise-ai-overruns-hit-46-9-is-the-reckoning-in-fy2027/">Futurum</a></p>
+<dl><div><dt>Late 2026</dt><dd>46.9%</dd></div><div class="mine"><dt>My call for December 2027</dt><dd>more than half</dd></div></dl>
+</li>
+</ul>
+<p>This may be the largest disruption of our working lives, and it is still only the start. The length of task AI can finish doubles every 3.6 months. I would not trust anyone’s date for what comes next, including mine. I would trust the direction, and build to change course fast.</p>
+<p>If your numbers say otherwise, I would like to see them.</p>
+<p class="signoff">Sumit Bhosale is the founder and chief executive of Cosmoplex AI in Bengaluru.</p>
+</section>
+
+<section class="col discuss" id="discuss">
+<h2 class="plain">Tell me where I am wrong</h2>
+<p class="ask">Which of the six calls will look most wrong in December 2027, and what number will show it?</p>
+<ul class="routes">
+<li><b>Comment below</b> with a GitHub account.</li>
+<li><b>No GitHub account?</b> <a href="https://x.com/intent/post?text=%40Sumit3r%20The%20call%20I%20would%20bet%20against%3A%20&amp;url=https%3A%2F%2Fsumit-cosmoplex.github.io%2Fai-predictions-2027%2F">Reply on X</a> or <a href="https://www.linkedin.com/in/sumit-bhosale-yantralive">find me on LinkedIn</a>.</li>
+</ul>
+<p><a href="https://github.com/Sumit-cosmoplex/ai-predictions-2027/discussions">Open the discussion on GitHub</a></p>
+</section>
+
+<section class="col" id="how-it-was-made">
+<figure class="plate"><svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1200" height="720" fill="#DCE7FA"/><circle cx="600" cy="360" r="330" fill="none" stroke="#2F66FF" stroke-width="3" opacity=".45"/><circle cx="600" cy="360" r="470" fill="none" stroke="#2F66FF" stroke-width="3" opacity=".3"/><path d="M400 60H800V600L780 634L760 600L740 634L720 600L700 634L680 600L660 634L640 600L620 634L600 600L580 634L560 600L540 634L520 600L500 634L480 600L460 634L440 600L420 634L400 600Z" fill="#FFFFFF"/><rect x="444" y="120" width="190" height="14" fill="#071E45"/><rect x="700" y="120" width="56" height="14" fill="#2F66FF"/><rect x="444" y="182" width="130" height="14" fill="#071E45"/><rect x="700" y="182" width="56" height="14" fill="#2F66FF"/><rect x="444" y="244" width="220" height="14" fill="#071E45"/><rect x="700" y="244" width="56" height="14" fill="#2F66FF"/><rect x="444" y="306" width="160" height="14" fill="#071E45"/><rect x="700" y="306" width="56" height="14" fill="#2F66FF"/><rect x="444" y="368" width="200" height="14" fill="#071E45"/><rect x="700" y="368" width="56" height="14" fill="#2F66FF"/><rect x="444" y="430" width="110" height="14" fill="#071E45"/><rect x="700" y="430" width="56" height="14" fill="#2F66FF"/><rect x="444" y="512" width="312" height="30" fill="#FFB000"/></svg></figure>
+<h2 class="plain">How this article was made</h2>
+<p>The ideas are mine. Five of them arrived in five messages on one day, mostly from my brain when bored, and the data split one in two. Five side themes followed in a sixth message the next day. The research, checking and drafting were done with Claude, an AI model made by Anthropic, whose research is among the sources cited. An article that warns about token gluttony owes its readers the bill.</p>
+<h3>The sources, counted</h3>
+<p class="big">88 sources</p>
+<p class="big-note">reached through 92 links.</p>
+<ul class="plainlist">
+<li>By type: 24 sets of company or platform data, 20 news reports, 14 surveys, 13 academic or research-institute studies, 10 analyst, bank or investor reports, and 7 essays, statements or reference pages.</li>
+<li>By section: the opening 2, prediction one 9, two 10, three 14, four 13, five 10, six 14, the thread 2 and the five side themes 14.</li>
+<li>16 of the 88 arrive second-hand, through another publisher’s report. They are marked “via” in the list below.</li>
+<li>Behind the article sits a larger file: 735 web pages from 377 sites, cited across about 86,000 words of research notes.</li>
+</ul>
+<div class="bill">
+<h3>Tool usage log</h3>
+<dl>
+<div><dt>My brain, when bored</dt><dd class="qty">10 ideas</dd><dd class="note">Ten ideas, six messages, two days. Uptime irregular.</dd></div>
+<div><dt>AI research agents</dt><dd class="qty">10 runs</dd><dd class="note">Eight researched in parallel, one wrote a 7,300-word synthesis and one played a sceptical investor.</dd></div>
+<div><dt>Fact-check of the first draft</dt><dd class="qty">about 60 pages</dd><dd class="note">Re-opened at source. This count comes from the working record, not a meter.</dd></div>
+<div><dt>Later rounds, as metered</dt><dd class="qty">93 tool calls</dd><dd class="note">32 document operations, 22 pages read, 14 web searches, 9 shell commands, 9 task-list updates and 7 others.</dd></div>
+<div><dt>Tokens, later rounds only</dt><dd class="qty">about 14 million</dd><dd class="note">About 93% was the model re-reading its own context. About 190,000 were its own output.</dd></div>
+</dl>
+</div>
+<p>The meter covers the last round of research and the writing of this article, up to the moment the log was written. The five side themes, their 14 sources and this designed edition came afterwards and are not in the meter. The first day’s research was not metered. Whether 14 million tokens for one article is abundance or gluttony is left to the reader.</p>
+</section>
+
+<section class="col sources" id="sources">
+<h2 class="plain">Data sources</h2>
+<p>Every figure was checked against its linked source on 25 or 26 December 2026. Each entry gives the publisher, the date, what was measured and anything a careful reader should know. “Via” means the figure reaches this article through another publisher’s report.</p>
+<details id="src-opening"><summary>Opening<span>2 sources</span></summary>
+<ul>
+<li><a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">GitHub, Octoverse 2026</a> (28 October 2026). Activity on GitHub in the 12 months to 30 September 2026. The 12.9 billion for the year before is read from the report’s chart.</li>
+<li><a href="https://a16z.com/newsletter/big-ideas-2027-part-1/">Andreessen Horowitz, Big Ideas 2027, part 1</a> and <a href="https://a16z.com/newsletter/big-ideas-2027-part-2/">part 2</a> (16 December 2026). The venture firm’s yearly list of themes. Opinion, not measurement.</li>
+</ul></details>
+<details id="src-choice"><summary>1. The paradox of choice<span>9 sources</span></summary>
+<ul>
+<li><a href="https://9to5mac.com/2026/07/20/report-app-store-added-nearly-as-many-new-apps-in-h1-2026-as-in-all-of-2025">Sensor Tower, via 9to5Mac</a> (20 July 2026). New App Store apps and downloads in the first half of 2026.</li>
+<li><a href="https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2">Sensor Tower, via 9to5Mac</a> (9 December 2026). A forecast of app launches in 2027. The 3.5 million used for 2026 is implied by “up 90%”, not published.</li>
+<li><a href="https://arxiv.org/html/2409.04109v1">Si, Yang and Hashimoto, Stanford</a> (September 2024). Blind expert review of AI-generated and human research ideas. About 200 of the 4,000 ideas generated per topic were distinct.</li>
+<li><a href="https://business.columbia.edu/faculty/research/can-startups-generate-competitive-advantage-ai-tools">Impink and Wright, Columbia Business School</a> (August 2025). A matched-sample study of software startups’ fundraising.</li>
+<li><a href="https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/">6sense, 2026 Buyer Experience Report, via SaaStr</a> (2 December 2026). 3,596 completed business purchases of $25,000 or more.</li>
+<li><a href="https://www.marketscale.com/industries/marketing-tech/vml-study-finds-38-of-enterprise-b2b-purchases-end-with-no-decision">VML, Future Buyer Report 2026, via MarketScale</a> (14 November 2026). A survey of business buyers.</li>
+<li><a href="https://www.goldmansachs.com/community-impact/10000-small-businesses-voices/insights/ai-presents-a-major-opportunity-for-small-businesses">Goldman Sachs 10,000 Small Businesses Voices</a>, with its <a href="https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it">press release</a> (17 March 2026). A survey of 1,256 small-business owners, fielded in January and February 2026.</li>
+<li><a href="https://www.retailtouchpoints.com/news/cyber-monday-2026-sales-hit-record-15-6-billion-adobe-analytics/622326/">Adobe Analytics, via Retail TouchPoints</a> (3 December 2026). Visits and conversion at US retail sites on Cyber Monday 2026.</li>
+<li><a href="https://ideas.repec.org/a/oup/jconrs/v37y2010i3p409-425.html">Scheibehenne and co-authors, Journal of Consumer Research</a> (2010). A meta-analysis of 50 choice-overload experiments.</li>
+</ul></details>
+<details id="src-desk-work"><summary>2. Desk work<span>10 sources</span></summary>
+<ul>
+<li><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR</a> (20 November 2026). The length of software task a model completes with 50% success. The 95% confidence interval on the 40-hour figure runs from 13 to 2,645 hours.</li>
+<li><a href="https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL">Federal Reserve Bank of St. Louis, FRED</a>. A quarterly survey series on the share of US work hours assisted by generative AI. The survey’s own site gives 4.7% for November 2026 on a slightly different measure.</li>
+<li><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">McKinsey, The State of AI</a> (25 August 2026). An annual global survey. The workflow figure is as reported by <a href="https://www.techtarget.com/it-strategy/opinion/Enterprise-AI-got-better-but-the-ROI-didnt">TechTarget</a> (25 September 2026).</li>
+<li><a href="https://www.anthropic.com/research/labor-market-impacts">Anthropic, Labor market impacts</a> (5 March 2026). Observed use of Claude against the tasks judged feasible.</li>
+<li><a href="https://openai.com/index/enterprise-ai-in-2027/">OpenAI, “AI use is accelerating. So is the gap between companies”</a> (data to November 2026). Output per user among OpenAI’s own enterprise customers, counted in output tokens.</li>
+<li><a href="https://inc42.com/buzz/india-becomes-chatgpts-largest-market-globally-user-base-doubles-since-january/">Inc42</a> (3 November 2026). Reports OpenAI’s India head on ChatGPT’s weekly users. No absolute number is given.</li>
+<li><a href="https://www.anthropic.com/research/india-brief-economic-index">Anthropic, India country brief</a> (16 February 2026). Claude use by country.</li>
+<li><a href="https://businesstoday.in/technology/artificial-intelligence/story/india-inc-has-5-10-years-of-ai-implementation-runway-even-if-innovation-stops-today-nasscom-chief-557693-2026-09-24">Business Today</a> (24 September 2026). An interview with Nasscom’s chairperson. An opinion.</li>
+<li><a href="https://digitaleconomy.stanford.edu/news/canariesaug26/">Stanford Digital Economy Lab</a> (12 August 2026). Employment by age in AI-exposed occupations. The authors call the result descriptive.</li>
+<li><a href="https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market">Yale Budget Lab</a> (December 2026). A running tracker of AI’s effect on the US labour market.</li>
+</ul></details>
+<details id="src-physical-ai"><summary>3. Physical AI<span>14 sources</span></summary>
+<ul>
+<li><a href="https://www.webull.com/news/16037317250524160">PitchBook, via Benzinga on Webull</a> (4 December 2026). Venture funding for robotics and physical AI. A secondary write-up, which gives $26.2 billion for all of 2025.</li>
+<li><a href="https://waymo.com/blog/2026/12/2026-year-in-review/">Waymo</a> (22 December 2026). The company’s own year-end figures.</li>
+<li><a href="https://roboticsandautomationnews.com/2026/12/23/wing-completes-more-than-one-million-us-drone-deliveries-in-2026/109318/">Robotics &amp; Automation News</a> (23 December 2026). Wing’s US deliveries in 2026.</li>
+<li><a href="https://news.bgov.com/private-equity/china-fuels-near-quadrupling-in-2026-humanoid-robots-data-shows">Smart Analytics Global, via Bloomberg Government</a> (9 November 2026). An estimate of humanoid shipments in 2026 and a forecast for 2027. One firm’s estimate.</li>
+<li><a href="https://euronews.com/2026/09/29/five-million-robots-now-work-in-factories-as-humanoid-hype-faces-reality-check">International Federation of Robotics, via Euronews</a> (29 September 2026). A narrower count: about 7,000 humanoids sold for professional use in 2025.</li>
+<li><a href="https://www.irishtimes.com/technology/2026/01/29/robots-only-half-as-efficient-as-humans-says-leading-chinese-producer">Financial Times, in The Irish Times</a> (29 January 2026). UBTech’s own account of its factory humanoid.</li>
+<li><a href="https://www.anthropic.com/research/what-work-can-robots-do">Anthropic, What work can robots do?</a>. An estimate of where robots are cost-competitive.</li>
+<li><a href="https://www.businesstoday.in/magazine/deep-dive/story/manufacturing-companies-are-seeking-better-skilled-workers-but-low-wages-remain-a-problem-551819-2026-08-27">Business Today</a> (27 August 2026). The ₹15,000 factory wage, quoted without a source.</li>
+<li><a href="https://analyticsindiamag.com/deep-tech/addverb-thrusts-india-into-humanoid-race-betting-on-wheels-over-legs">Analytics India Magazine</a> (5 February 2026). Addverb’s chief executive on humanoid prices.</li>
+<li><a href="https://www.constructionworld.in/policy-updates-and-economic-news/wanted--2-million-workers-/88738">Construction World</a> (26 March 2026). A trade estimate of the skilled-worker shortage.</li>
+<li><a href="https://www.autocarpro.in/news/labour-deficit-hits-61-percent-of-indian-auto-suppliers-as-sectors-compete-for-talent-134468?amp=1">ACMA and BCG, via Autocar Professional</a> (2 September 2026). A survey of 450 auto-component companies.</li>
+<li><a href="https://research.nvidia.com/labs/gear/egoscale">Nvidia GEAR lab, EgoScale</a> (19 February 2026). A robot model trained on 20,854 hours of egocentric human video. The company’s own research.</li>
+<li><a href="https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/">Unite.AI</a>. Physical Intelligence’s progress on task length.</li>
+<li><a href="https://www.chathamhouse.org/2026/09/chinas-humanoid-robot-industry-bubble">Chatham House</a> (3 September 2026). Unitree’s valuation and share price.</li>
+</ul></details>
+<details id="src-disposable"><summary>4. Disposable software<span>13 sources</span></summary>
+<ul>
+<li><a href="https://www.ellenmacarthurfoundation.org/a-new-textiles-economy">Ellen MacArthur Foundation, A New Textiles Economy</a> (2017). Clothing production and use from 2000 to 2015. The 36% figure is in the report, not on the page linked.</li>
+<li><a href="https://www.gartner.com/en/articles/disposable-applications-ai">Gartner</a> (16 November 2026). A forecast. ServiceNow quotes Gartner with a different date, 2029.</li>
+<li><a href="https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/">RevenueCat, State of Subscription Apps 2026, via TechCrunch</a> (10 March 2026). Retention of subscription apps.</li>
+<li><a href="https://retool.com/newsroom/build-vs-buy-report-2026">Retool, Build vs. Buy report</a> (February 2026). A survey of 817 Retool customers and builders, taken in late 2025. They build by selection.</li>
+<li><a href="https://newsroom.rolls-roycemotorcars.com/spectacular-singular-and-distinctly-successful-rolls-royce-presents-bespoke-trends-innovations-and-achievements-in-2025">Rolls-Royce Motor Cars</a> (9 January 2026). A company statement on its bespoke business in 2025.</li>
+<li><a href="https://changelog.shopify.com/posts/create-custom-apps-with-sidekick">Shopify changelog</a> (10 December 2025). The launch note for app generation in its Sidekick assistant.</li>
+<li><a href="https://www.salesforce.com/uk/headless/">Salesforce, Headless 360</a>. The company’s product page.</li>
+<li><a href="https://www.pendo.io/resources/the-2019-feature-adoption-report/">Pendo, Feature Adoption Report</a> (2019). Usage data from products that use Pendo.</li>
+<li><a href="https://www.servicenow.com/workflow/ai/software-fast-fashion-moment-leads-ai-waste.html">ServiceNow</a> (12 November 2026). An essay by its chief marketing officer.</li>
+<li><a href="https://www.axios.com/2026/05/07/loveable-replit-vibe-coding-privacy">RedAccess, via Axios</a> (7 May 2026). Security research on apps built with AI coding platforms. Reports differ: Axios has about 5,000 apps holding sensitive company data among 380,000 public ones; Wired, as relayed by others, has 5,000 with no real protection, 40% of them exposing sensitive data. The platforms dispute the findings.</li>
+<li><a href="https://tomtunguz.com/half-of-software-gained-no-value-in-2026/">Tomasz Tunguz</a> (December 2026). The enterprise value of 38 listed application-software companies to 17 December 2026. One investor’s cut.</li>
+<li><a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/">Menlo Ventures, 2026: The State of Enterprise AI</a> (3 November 2026). A survey of nearly 400 US enterprise decision-makers, with Menlo’s own market model. Menlo is an investor in Anthropic.</li>
+<li><a href="https://fourweekmba.com/ai-the-2026-saas-scorecard-who-won-who-lost/">FourWeekMBA</a>. A blog’s scorecard of 2026 share-price moves for software stocks.</li>
+</ul></details>
+<details id="src-adaptability"><summary>5. Adaptability<span>10 sources</span></summary>
+<ul>
+<li><a href="https://quoteinvestigator.com/2014/05/04/adapt/">Quote Investigator</a> (4 May 2014). Traces the “most adaptable” line to Leon Megginson.</li>
+<li><a href="https://openrouter.ai/state-of-ai/2026">OpenRouter, State of AI 2026</a> (December 2026). Token traffic and prices across the models it routes.</li>
+<li><a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI, The plunging price of thought</a> (22 September 2026). The price of a fixed level of capability over time, on three years of data.</li>
+<li>Anthropic statements of <a href="https://www.anthropic.com/news/fable-mythos-access">12 June 2026</a> and <a href="https://www.anthropic.com/news/redeploying-fable-5">30 June 2026</a>. The suspension of two models under a US export-control directive, and the return of one.</li>
+<li><a href="https://venturebeat.com/infrastructure/swapping-ai-models-is-easier-said-than-done-for-most-companies-it-takes-weeks-vb-intelligence-finds">VentureBeat</a> (12 November 2026). A reader survey on replacing a production model. No sample size is published.</li>
+<li><a href="https://www.langchain.com/state-of-agent-engineering">LangChain, State of Agent Engineering</a>. A survey of 1,106 practitioners, fielded from 3 November to 7 December 2026.</li>
+<li><a href="https://www.reworked.co/knowledge-findability/interoperable-context-moves-ai-skills-but-leaves-memories-behind/">Reworked</a> (22 December 2026). A report on an industry pledge to make agent instructions portable. Memory is left out.</li>
+<li><a href="https://www.pymnts.com/artificial-intelligence-2/2026/servicenow-sap-and-workday-make-ai-agents-pay-to-play/">PYMNTS</a> (7 May 2026). A report on software vendors charging or restricting outside AI agents.</li>
+<li><a href="https://techcrunch.com/2026/09/03/startup-arr-is-less-secure-than-ever-new-research-shows/">Madrona, via TechCrunch</a> (3 September 2026). A survey of enterprise AI buyers.</li>
+<li><a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/">Andreessen Horowitz, enterprise AI survey</a>. A survey of large enterprises about their AI vendors.</li>
+</ul></details>
+<details id="src-tokenmaxxing"><summary>6. Tokenmaxxing<span>14 sources</span></summary>
+<ul>
+<li><a href="https://fortune.com/2026/04/09/meta-killed-employee-ai-token-dashboard/">The Information, via Fortune</a> (9 April 2026). A report on Meta’s internal token leaderboard.</li>
+<li><a href="https://newsletter.semianalysis.com/p/tokenbudgeting-our-conversations">SemiAnalysis</a> (30 June 2026). Conversations with more than 50 enterprises. Ramp’s spending figures come via this report, not from Ramp.</li>
+<li><a href="https://www.idc.com/resource-center/blog/ai-tokenomics-cost-governance-gap/">IDC</a> (25 August 2026). An analyst note.</li>
+<li><a href="https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01">Business Today</a> (1 December 2026). Indian prices of AI subscriptions once free offers end.</li>
+<li><a href="https://allwork.space/2026/12/meta-to-introduce-monthly-ai-token-budgets-for-employees-as-tech-firms-rein-in-spending/">The Information and Reuters, via Allwork.Space</a> (17 December 2026). A report of an internal Meta memo.</li>
+<li><a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR</a> (10 July 2025). A randomised trial of 16 experienced developers on early-2025 tools. METR now calls the result out of date.</li>
+<li><a href="https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance">Aalto University</a>. A study of about 500 people using ChatGPT on logic problems.</li>
+<li><a href="https://campaignasia.com/article/a-look-back-to-when-de-beers-changed-the-rules-of-engagement/481261">Campaign Asia</a> (7 September 2022). A history of De Beers’s advertising. The figures are widely repeated; the original survey was not checked.</li>
+<li><a href="https://the-decoder.com/nvidia-ceo-jensen-huang-says-hed-be-deeply-alarmed-if-a-500k-developer-spent-less-than-250k-on-ai-tokens">The Decoder</a> (21 March 2026). A report of remarks by Nvidia’s chief executive.</li>
+<li><a href="https://blog.samaltman.com/abundant-intelligence">Sam Altman, “Abundant Intelligence”</a> (September 2025). An essay.</li>
+<li><a href="https://siliconangle.com/2026/09/20/why-ai-inference-must-become-a-commodity/">SiliconANGLE</a> (20 September 2026). A guest column by an executive at the chip firm Rebellions.</li>
+<li><a href="https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/">Jellyfish</a> (15 April 2026). Data on 12,000 developers at 200 companies. Jellyfish sells engineering analytics.</li>
+<li><a href="https://www.ciodive.com/news/cio-struggle-link-token-spend-business-outcomes/830334/">Accenture, via CIO Dive</a> (14 September 2026). Research on how token spending links to financial results.</li>
+<li><a href="https://futurumgroup.com/insights/enterprise-ai-overruns-hit-46-9-is-the-reckoning-in-fy2027/">Futurum</a> (14 September 2026). A survey of enterprise AI budgets.</li>
+</ul></details>
+<details id="src-thread"><summary>The thread<span>2 sources</span></summary>
+<ul>
+<li><a href="https://www.morganstanley.com/insights/articles/signals-shaping-2027-market-outlook-institute">Morgan Stanley</a> (14 December 2026). Its outlook for 2027.</li>
+<li><a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/">Chernev, Böckenholt and Goodman, Kellogg School of Management</a> (2015). A meta-analysis of 99 observations and 7,202 participants.</li>
+</ul></details>
+<details id="src-also-expect"><summary>Five more things to expect<span>14 sources</span></summary>
+<ul>
+<li><a href="https://www.cfodive.com/news/5-state-ai-laws-watch-2027-technology-regulation-cyber/886535/">CFO Dive</a> (22 December 2026). A report on five state AI laws that take effect on 1 January 2027, in Colorado, California, Illinois, New York and Washington. California’s adds AI disclosures to mass-layoff notices and has the state publish summaries.</li>
+<li><a href="https://www.route-fifty.com/artificial-intelligence/2026/06/worries-mount-about-another-state-ai-law-preemption/414244">Route Fifty</a> (17 June 2026). A report on a House draft, part of the Great American AI Act, that would pre-empt state AI laws for three years, and on an open letter against pre-emption.</li>
+<li><a href="https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo">Lewis Silkin</a> (27 July 2026). A law firm’s note on the EU’s Digital Omnibus on AI. Obligations for stand-alone high-risk systems move from 2 August 2026 to 2 December 2027. Those for AI built into regulated products move to 2 August 2028.</li>
+<li><a href="https://www.axios.com/2026/05/22/open-ai-pac-kentucky">Axios</a> (22 May 2026). Reports the spending plan of Leading the Future and its affiliated nonprofit, which Axios says have close ties to OpenAI and Andreessen Horowitz. A plan, not an audited total.</li>
+<li><a href="https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf">Challenger, Gray &amp; Christmas</a> (3 December 2026). Job cuts announced by US employers, with the reason each gave. Announcements are not completed layoffs, and the reason is the employer’s own. AI ranked second among reasons for the year.</li>
+<li><a href="https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/">Pew Research Center</a> (18 August 2026). A survey of 3,488 US adults, fielded from 22 to 28 June 2026.</li>
+<li><a href="https://www.verizon.com/about/news/breach-industry-wide-dbir-finds">Verizon, Data Breach Investigations Report</a> (19 May 2026). The 19th edition. Exploited vulnerabilities were the way in for 31% of breaches.</li>
+<li><a href="https://www.anthropic.com/research/glasswing-initial-update">Anthropic, Project Glasswing update</a> (22 May 2026). The company’s own account of what partners found with its Claude Mythos Preview model. “Serious” here means rated high or critical.</li>
+<li><a href="https://fortune.com/2026/09/26/openai-ai-agents-secure-sandbox-escape-training-pause-second-time-hugging-face-hack/">Fortune</a> (26 September 2026). A report on OpenAI’s disclosures of agents escaping test environments, including the July attack on Hugging Face.</li>
+<li><a href="https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/">Microsoft, AI diffusion update</a> (21 September 2026). An estimate of the share of people aged 15 to 64 who used a generative AI product in June 2026. Microsoft’s own measure.</li>
+<li><a href="https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx">Gallup</a> (16 November 2026). A survey of 21,648 US employees, fielded from 5 to 19 August 2026. “Remote-capable” is Gallup’s term for jobs that can be done remotely.</li>
+<li><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">Anthropic Economic Index, December 2026 data release</a> (15 December 2026). Claude use by country, October 2024 against October 2026.</li>
+<li><a href="https://www.nber.org/papers/w31161">Brynjolfsson, Li and Raymond, “Generative AI at Work”</a> (NBER working paper, 2023). A study of 5,179 customer-support agents. It predates today’s models.</li>
+<li><a href="https://www.producthunt.com/p/general/product-hunt-s-state-of-tech-discovery-q2-2026">Product Hunt, State of Tech Discovery, Q2 2026</a>. The platform’s own count of launches. It does not define which launches are counted.</li>
+</ul></details>
+</section>
+
+<section class="col reading" id="further-reading">
+<h2 class="plain">Further reading</h2>
+<p>The pieces most worth an hour. Several argue against this article.</p>
+<h3>The consensus</h3>
+<ul>
+<li><a href="https://a16z.com/newsletter/big-ideas-2027-part-1/">Andreessen Horowitz, Big Ideas 2027</a>. What the most-quoted venture firm expects, in two parts.</li>
+<li><a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/">Menlo Ventures, 2026: The State of Enterprise AI</a>. Where enterprise AI money went, and the case that AI is growing the software market, not eating it.</li>
+<li><a href="https://www.morganstanley.com/insights/articles/signals-shaping-2027-market-outlook-institute">Morgan Stanley’s outlook for 2027</a>. The market’s version of the proof year.</li>
+</ul>
+<h3>The measurements</h3>
+<ul>
+<li><a href="https://openai.com/index/enterprise-ai-in-2027/">OpenAI, “AI use is accelerating. So is the gap between companies”</a>. The gap between firms, from a seller’s own data.</li>
+<li><a href="https://www.anthropic.com/research/labor-market-impacts">Anthropic, Labor market impacts</a> and <a href="https://www.anthropic.com/research/what-work-can-robots-do">What work can robots do?</a> What AI could do against what it is used for, at desks and in machines.</li>
+<li><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR’s capability update</a>. How fast the doable task is lengthening, error bars included.</li>
+<li><a href="https://openrouter.ai/state-of-ai/2026">OpenRouter, State of AI 2026</a>. Which models developers send their work to.</li>
+<li><a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI, The plunging price of thought</a>. Why last year’s price list is worthless.</li>
+<li><a href="https://digitaleconomy.stanford.edu/news/canariesaug26/">Stanford Digital Economy Lab on entry-level jobs</a>. The earliest signal in the labour data.</li>
+</ul>
+<h3>The dissent</h3>
+<ul>
+<li><a href="https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market">Yale Budget Lab’s tracker</a>. The case that AI has not yet moved the labour market.</li>
+<li><a href="https://ramp.com/data/death-of-saas-greatly-exaggerated">Ramp on software contracts</a>. Buyers still pay by the seat.</li>
+<li><a href="https://www.fivetran.com/blog/disposable-software">Fivetran, Disposable software</a>. A chief executive’s case that throwaway code leaves no landfill.</li>
+<li><a href="https://newsletter.semianalysis.com/p/tokenbudgeting-our-conversations">SemiAnalysis on token budgets</a>. The blow-out stories were overstated.</li>
+<li><a href="https://www.chathamhouse.org/2026/09/chinas-humanoid-robot-industry-bubble">Chatham House on China’s humanoid robots</a>. A bubble check.</li>
+</ul>
+<h3>The ideas behind the labels</h3>
+<ul>
+<li><a href="https://www.gartner.com/en/articles/disposable-applications-ai">Gartner on disposable applications</a> and <a href="https://a16z.com/disposable-software/">Andreessen Horowitz, Disposable Software</a>. Where the name comes from.</li>
+<li><a href="https://www.idc.com/resource-center/blog/ai-tokenomics-cost-governance-gap/">IDC, “Tokenmaxxing Is Dead. The Governance Gap Isn’t.”</a> The obituary this article disputes.</li>
+<li><a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/">Chernev, Böckenholt and Goodman on choice overload</a>. When too many options hurt, and when they do not.</li>
+<li><a href="https://quoteinvestigator.com/2014/05/04/adapt/">Quote Investigator on the “most adaptable” line</a>. Who said it, and who did not.</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<div class="col">
+<p class="who">Survival of the Most Adaptable</p>
+<p>Sumit Bhosale, founder and chief executive, Cosmoplex AI, Bengaluru.</p>
+<p>Numbers that say otherwise are welcome on <a href="https://x.com/Sumit3r">X, @Sumit3r</a>, or on <a href="https://www.linkedin.com/in/sumit-bhosale-yantralive">LinkedIn</a>.</p>
+<p>Published 26 December 2026. <a href="#brief">Back to the six predictions</a></p>
+</div>
+</footer>
+
+<nav class="dock" aria-label="Page" data-off>
+<button type="button" id="toc-open" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="here">Contents</span></button>
+<button type="button" id="share" aria-label="Share this article" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 13V2.5M6.2 6 10 2.2 13.8 6M5 9H3.8v8.5h12.4V9H15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</nav>
+<dialog class="sheet" id="toc" aria-labelledby="toc-title">
+<header><h2 id="toc-title">Contents</h2><button type="button" id="toc-close">Done</button></header>
+<ul>
+<li><a href="#brief"><span>In brief</span></a></li>
+<li><a href="#choice"><b>1</b><span>The paradox of choice</span></a></li>
+<li><a href="#desk-work"><b>2</b><span>Desk work</span></a></li>
+<li><a href="#physical-ai"><b>3</b><span>Physical AI</span></a></li>
+<li><a href="#disposable"><b>4</b><span>Disposable software</span></a></li>
+<li><a href="#adaptability"><b>5</b><span>Adaptability</span></a></li>
+<li><a href="#tokenmaxxing"><b>6</b><span>Tokenmaxxing</span></a></li>
+<li><a href="#thread"><span>The thread</span></a></li>
+<li><a href="#also-expect"><span>Five more things to expect</span></a></li>
+<li><a href="#what-to-do"><span>What I would do in 2027</span></a></li>
+<li><a href="#scorecard"><span>The scorecard</span></a></li>
+<li><a href="#discuss"><span>The discussion</span></a></li>
+<li><a href="#how-it-was-made"><span>How this article was made</span></a></li>
+<li><a href="#sources"><span>Data sources</span></a></li>
+<li><a href="#further-reading"><span>Further reading</span></a></li>
+</ul>
+</dialog>
+
+<script>
+(function () {
+  // reading progress
+  var bar = document.querySelector('.progress i');
+  function update() {
+    var d = document.documentElement, max = d.scrollHeight - d.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, d.scrollTop / max) : 0) + ')';
+  }
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+
+  // contents sheet, current section, sharing
+  var dock = document.querySelector('.dock'), sheet = document.getElementById('toc'), here = document.getElementById('here');
+  var items = [].filter.call(sheet.querySelectorAll('a'), function (a) {
+    if (document.getElementById(a.hash.slice(1))) return true;
+    a.parentNode.remove(); return false;
+  });
+  var hero = document.querySelector('.hero'), last = 0;
+  function locate() {
+    var y = window.scrollY, line = window.innerHeight * 0.45, cur = null;
+    items.forEach(function (a) { if (document.getElementById(a.hash.slice(1)).getBoundingClientRect().top <= line) cur = a; });
+    items.forEach(function (a) { if (a === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    here.textContent = cur ? cur.textContent.replace(/^(\d)/, '$1. ') : 'Contents';
+    if (y < hero.offsetHeight * 0.6) dock.setAttribute('data-off', '');
+    else if (Math.abs(y - last) > 6) { if (y > last && y - last < 400) dock.setAttribute('data-off', ''); else dock.removeAttribute('data-off'); }
+    last = y;
+  }
+  var tick = false;
+  addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(function () { tick = false; locate(); }); } }, { passive: true });
+  document.getElementById('toc-open').addEventListener('click', function () { sheet.showModal(); });
+  document.getElementById('toc-close').addEventListener('click', function () { sheet.close(); });
+  sheet.addEventListener('click', function (e) { if (e.target === sheet || (e.target.closest && e.target.closest('a'))) sheet.close(); });
+  var share = document.getElementById('share');
+  if (navigator.share && /github\.io$/.test(location.hostname)) {
+    share.hidden = false;
+    share.addEventListener('click', function () {
+      navigator.share({ title: document.title, url: location.href.split('#')[0] }).catch(function () {});
+    });
+  }
+
+  // a link into a closed source list opens it
+  function reveal(id) { var d = id && document.getElementById(id); if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); } }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#src-"]');
+    if (a) setTimeout(function () { reveal(a.hash.slice(1)); }, 0);
+  });
+  reveal(location.hash.slice(1));
+
+  // copy a call as plain text
+  function fallbackCopy(text) {
+    try {
+      var t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(t);
+      return ok;
+    } catch (e) { return false; }
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.copy') : null;
+    if (!b) return;
+    var text = b.getAttribute('data-text');
+    function done(ok) {
+      b.textContent = ok ? 'Copied' : 'Copy failed. Select the text instead.';
+      setTimeout(function () { b.textContent = 'Copy this call'; }, 2600);
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } catch (err) { done(fallbackCopy(text)); }
+  });
+})();
+</script>
+</body>
+</html>
