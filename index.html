@@ -120,6 +120,10 @@ h3{font-weight:700;font-size:1.4em;line-height:1.12;margin:1.9em 0 .55em}
 .score dd{font:700 1.18em/1.15 var(--display)}
 .signoff{color:var(--muted)}
 
+.credits{list-style:none;counter-reset:n;padding:0;margin:1.4rem 0 1.6rem}
+.credits li{counter-increment:n;display:grid;grid-template-columns:3.4rem 1fr;column-gap:.6rem;border-top:3px solid var(--ink);padding:1rem 0 .2rem}
+.credits li::before{content:counter(n);grid-row:1/3;font:800 4.4rem/.8 var(--display);font-stretch:80%;color:var(--c)}
+.credits h3{margin:0 0 .4rem}
 .big{font:800 clamp(4rem,21vw,8rem)/.85 var(--display);font-stretch:80%;letter-spacing:-.03em;margin-bottom:.3rem!important}
 .big-note{font-weight:600}
 .plainlist{list-style:none;padding:0;margin:0 0 1.8rem}
@@ -472,7 +476,12 @@ button:active{transform:scale(.97)}
 
 <section class="col" id="how-it-was-made">
 <h2 class="plain">How this article was made</h2>
-<p>The ideas are mine. Five of them arrived in five messages on one day, mostly from my brain when bored, and the data split one in two. Five side themes followed in a sixth message the next day. The research, checking and drafting were done with Claude, an AI model made by Anthropic, whose research is among the sources cited. An article that warns about token gluttony owes its readers the bill.</p>
+<p>It took two of us, if you count a crew of AI agents as one.</p>
+<ol class="credits">
+<li><h3>My brain, when bored</h3><p>Five ideas turned up in five messages on one day. The data split one of them in two, which is how five became six. Five side themes followed the next day, so it must still have been bored. The opinions are mine, and so are the wrong ones.</p></li>
+<li><h3>A crew of AI agents, with Claude running the show</h3><p>Claude, an AI model made by Anthropic, did the orchestration. It sent eight agents off to research, had one write up what they found and asked another to play a sceptical investor. Then it checked the facts and drafted the text, and I argued with it. Anthropic’s own research is among the sources, so read those with that in mind.</p></li>
+</ol>
+<p>An article that warns about token gluttony owes its readers the bill. It is below.</p>
 <h3>The sources, counted</h3>
 <p class="big">88 sources</p>
 <p class="big-note">reached through 92 links.</p>
